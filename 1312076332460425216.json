@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "status": "running",
+  "status": "ready",
   "league_id": "1312076332460425216",
   "league_name": "Family Dynasty",
   "season": "2026",
-  "week": 12,
-  "generated": "2026-11-24T19:09:49.098Z",
+  "week": 13,
+  "generated": "2026-12-01T19:15:12.087Z",
   "values_source": {
     "name": "FantasyCalc",
     "url": "https://fantasycalc.com",
     "api": "https://api.fantasycalc.com/values/current?isDynasty=true&numQbs=2&numTeams=12&ppr=1",
-    "fetched": "2026-11-24T19:01:32.090Z"
+    "fetched": "2026-12-01T19:01:08.191Z"
   },
   "me": {
     "name": "Bob’s Dynasty",
-    "record": "7-4",
+    "record": "8-4",
     "thin": [
       "RB",
       "TE"
@@ -26,108 +26,108 @@
   },
   "trades": [
     {
-      "id": "an5a2w",
+      "id": "1mss4tf",
       "partner": {
-        "roster_id": 7,
-        "name": "Elite 11 QB camp",
-        "user": "JohnStruyk",
-        "record": "1-10",
+        "roster_id": 12,
+        "name": "The Galactic Empire",
+        "user": "HenryMyos",
+        "record": "8-4",
         "thin": [
-          "RB",
-          "TE"
+          "TE",
+          "QB"
         ],
         "deep": [
-          "QB",
+          "RB",
           "WR"
         ]
       },
       "give": [
         {
-          "id": "8131",
-          "n": "Isaiah Likely",
-          "p": "TE",
+          "id": "11632",
+          "n": "Malik Nabers",
+          "p": "WR",
           "t": "NYG",
-          "v": 3733,
-          "pr": 4,
-          "trend": 365,
-          "trendPct": 0.11,
+          "v": 6693,
+          "pr": 5,
+          "trend": 17,
+          "trendPct": 0,
           "status": null,
           "sidelined": false,
-          "tag": "sell_high",
-          "tagBy": "research",
+          "tag": null,
+          "tagBy": null,
           "form": {
-            "g": 10,
-            "ppg": 16.7,
-            "proj": 12,
-            "perf": 1.39,
+            "g": 11,
+            "ppg": 15.4,
+            "proj": 14.7,
+            "perf": 1.05,
             "snap": 77,
-            "tgtShare": 25,
-            "tpg": 8.3,
+            "tgtShare": 29,
+            "tpg": 9.4,
             "touches": null,
-            "rz": 1.1
+            "rz": 1
           }
         },
         {
-          "id": "11586",
-          "n": "Blake Corum",
+          "id": "8151",
+          "n": "Kenneth Walker III",
           "p": "RB",
-          "t": "LAR",
-          "v": 2395,
-          "pr": 25,
-          "trend": 632,
-          "trendPct": 0.36,
-          "status": null,
+          "t": "KC",
+          "v": 5978,
+          "pr": 3,
+          "trend": -546,
+          "trendPct": -0.08,
+          "status": "Out",
           "sidelined": false,
           "tag": "sell_high",
           "tagBy": "research",
           "form": {
-            "g": 10,
-            "ppg": 11.6,
-            "proj": 8.4,
-            "perf": 1.38,
-            "snap": 33,
-            "tgtShare": 6,
-            "tpg": 2.1,
-            "touches": 11.6,
-            "rz": 1.7
+            "g": 8,
+            "ppg": 25.3,
+            "proj": 19.7,
+            "perf": 1.29,
+            "snap": 74,
+            "tgtShare": 15,
+            "tpg": 4.5,
+            "touches": 23.1,
+            "rz": 5.3
           }
         }
       ],
       "get": [
         {
-          "id": "4037",
-          "n": "Chris Godwin Jr.",
-          "p": "WR",
-          "t": "TB",
-          "v": 996,
-          "pr": 81,
-          "trend": -303,
-          "trendPct": -0.23,
+          "id": "9509",
+          "n": "Bijan Robinson",
+          "p": "RB",
+          "t": "ATL",
+          "v": 9034,
+          "pr": 2,
+          "trend": -641,
+          "trendPct": -0.07,
           "status": null,
           "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "research",
+          "tag": null,
+          "tagBy": null,
           "form": {
-            "g": 10,
-            "ppg": 6.2,
-            "proj": 10.2,
-            "perf": 0.61,
-            "snap": 84,
-            "tgtShare": 16,
-            "tpg": 4.1,
-            "touches": null,
-            "rz": 0.4
+            "g": 11,
+            "ppg": 20.9,
+            "proj": 22.3,
+            "perf": 0.94,
+            "snap": 74,
+            "tgtShare": 15,
+            "tpg": 4.3,
+            "touches": 22.6,
+            "rz": 3.6
           }
         },
         {
-          "id": "pick_2027_1_7",
-          "n": "2027 1st (Early)",
+          "id": "pick_2027_1_3",
+          "n": "2027 1st (Mid)",
           "p": "PICK",
-          "t": "own",
-          "v": 4903,
+          "t": "via Revenge of the Roofers",
+          "v": 3379,
           "pr": null,
-          "trend": -218,
-          "trendPct": -0.04,
+          "trend": 48,
+          "trendPct": 0.01,
           "status": null,
           "sidelined": false,
           "tag": null,
@@ -136,331 +136,130 @@
           "isPick": true,
           "season": 2027,
           "round": 1,
-          "slot": "early",
-          "from": 7
+          "slot": "mid",
+          "from": 3
         }
       ],
       "value": {
-        "give": 6128,
-        "get": 5899,
-        "giveAdj": 5649,
-        "getAdj": 5700,
-        "diffPct": 0.01,
+        "give": 12671,
+        "get": 12413,
+        "giveAdj": 11475,
+        "getAdj": 11737,
+        "diffPct": 0.029,
         "fair": true,
         "verdict": "Even"
       },
       "you": {
-        "gainPct": 0.5,
+        "gainPct": 1.4,
         "changes": {
           "in": [
             {
-              "n": "Harold Fannin Jr.",
-              "slot": "TE"
+              "n": "Bijan Robinson",
+              "slot": "RB"
+            },
+            {
+              "n": "Luther Burden III",
+              "slot": "FLEX"
             }
           ],
           "out": [
             {
-              "n": "Isaiah Likely",
-              "slot": "TE"
+              "n": "Kenneth Walker III",
+              "slot": "RB"
+            },
+            {
+              "n": "Malik Nabers",
+              "slot": "WR"
             }
           ]
         },
         "drop": null
       },
       "them": {
-        "gainPct": 21.7
+        "gainPct": 0
       },
-      "headline": "Sell Likely and Corum at their peak for a 2027 1st plus Godwin — Fannin already covers your TE1 slot for free",
-      "summary": "Isaiah Likely and Blake Corum are both producing well above their roles right now; cash them in for a future first-round pick and a cheap buy-low receiver while Harold Fannin Jr. is already playing well enough to absorb the TE1 job.",
-      "confidence": "medium",
+      "headline": "Cash in an oft-out Kenneth Walker and spare WR depth for a workhorse plus a 1st",
+      "summary": "Walker has missed multiple recent games behind an emerging Emmett Johnson; pair him with deep WR depth for Bijan Robinson and a 2027 first.",
+      "confidence": "high",
       "why": {
         "give": [
-          "Isaiah Likely is at 16.7 ppg against a 12.0 projection (1.39x) on a 77% snap share and 25% target share",
-          "Blake Corum is at 11.6 ppg against an 8.4 projection (1.38x) on just a 33% snap share and 6% target share",
-          "Both are up on the 30-day trend (Likely +11%, Corum +36%), the window to sell before the market corrects"
+          "Walker (groin) has missed multiple recent games with rookie Emmett Johnson taking over as the Chiefs' lead back; his price (1.29x projection, 23.1 touches/g) still reflects pre-injury form.",
+          "Nabers is a stud, but your roster is deep at WR and thin at RB — he's the piece you can spend without weakening a starting spot you need."
         ],
         "get": [
-          "Chris Godwin Jr. is at 6.2 ppg against a 10.2 projection (0.61x) while still playing 84% of snaps",
-          "His role hasn't shrunk, the production has: a 16% target share is modest but his snap count says he's not buried",
-          "The 2027 1st (Early) is priced at 4,903 — this league's own first-round picks have hit at a 4% bust rate"
+          "Bijan Robinson is a true workhorse (74% snaps, 22.6 touches/g, 3.6 red-zone looks/g) who signed a three-year, $75M extension in August — minimal role risk.",
+          "A 2027 1st adds capital in a league where first-round picks have busted only 4% of the time and produced three of its best-ever hits."
         ],
         "you": [
-          "Harold Fannin Jr. is already rostered and outproducing his own role (87% snap, 20% target share), so he fills TE1 at no cost",
-          "You bank a projected-early 2027 first and add a buy-low WR for bench depth without touching your starting lineup"
+          "Bijan Robinson takes over your starting RB spot from Walker, and Luther Burden III slides into the open flex — a clean upgrade at your thinnest position."
         ],
         "them": [
-          "Elite 11 QB camp is 1-10 and thin at RB/TE — Corum and Likely are immediate roster upgrades at both spots",
-          "The deal is priced even by value, so they're not giving up the pick at a discount, just spending future equity on present need"
+          "The Galactic Empire are deep at RB/WR and thin at TE/QB, but Nabers' 29% target share is a name worth moving for even outside a direct need, and Walker's touch volume still reads well on paper."
         ],
         "experts": [
-          "The Giants signed Likely to a 3-year, $40M deal this offseason expecting him featured in the passing game (SI, Giants.com)",
-          "Corum remains the clear change-of-pace back behind an extended Kyren Williams in Los Angeles, with limited room to grow (SI Rams preview)",
-          "Godwin's target share has been squeezed by Tampa Bay's younger receivers, but he's still playing a full complement of snaps (Yardbarker)"
+          "The Giants reportedly called Atlanta about trading for Bijan Robinson before the November 2026 deadline — a sign of how the league values him even as a seller here.",
+          "Kenneth Walker has missed multiple games with a groin injury since Week 10, with Emmett Johnson again the workhorse in his place when he's out."
         ]
       },
       "risks": [
-        "Fannin was also flagged as a sell-high candidate by the numbers — his own price could cool before you've gotten a full season from him",
-        "A rebuilding 1-10 team spending a future 1st on two complementary vets instead of hoarding picks is the shakier part of this for them"
+        "If Walker's groin clears and Andy Reid reinstalls him as the lead back, this reads as selling at the bottom instead of the top.",
+        "A 2027 1st is a year away, and the Galactic Empire's 8-4 record means it could land in the back half of the round."
       ],
       "sources": [
         {
-          "title": "Giants Country: Giants make the grade after acquiring free agent TE Isaiah Likely",
-          "url": "https://www.si.com/nfl/giants/onsi/big-blue-plus/giants-make-the-grade-after-acquiring-free-agent-te-isaiah-likely-01kka5hj4yhg"
+          "title": "Giants reportedly contacted Falcons about trading for Bijan Robinson",
+          "url": "https://www.foxsports.com/stories/nfl/saquon-barkley-news-eagles-running-backs-cowboys-matchup"
         },
         {
-          "title": "Rams 90-Man Roster Player Preview: Can Blake Corum Earn a Bigger Role in 2026?",
-          "url": "https://www.si.com/nfl/rams/onsi/blake-corum-rams-player-preview-2026"
+          "title": "Late stand lifts Broncos past Chiefs into AFC West lead",
+          "url": "https://www.newstribune.com/news/2026/nov/02/late-stand-lifts-broncos-past-chiefs-into-afc-west-lead/"
         },
         {
-          "title": "Chris Godwin Jr.'s diminished role with the Bucs",
-          "url": "https://www.yardbarker.com/nfl/articles/chris_godwin_jrs_diminished_role_with_the_bucs/s1_17102_44456324"
+          "title": "Congrats Bijan: Falcons RB received texts from Matthew McConaughey and more",
+          "url": "https://www.ajc.com/sports/2026/08/congrats-bijan-falcons-rb-received-texts-from-matthew-mcconaughey-more/"
         }
       ]
     },
     {
-      "id": "1xs4jxv",
+      "id": "1mg4g04",
       "partner": {
-        "roster_id": 2,
-        "name": "Mother Theresa’s child",
-        "user": "paigie123456789",
-        "record": "5-6",
+        "roster_id": 12,
+        "name": "The Galactic Empire",
+        "user": "HenryMyos",
+        "record": "8-4",
         "thin": [
-          "QB",
-          "RB"
+          "TE",
+          "QB"
         ],
         "deep": [
-          "TE",
+          "RB",
           "WR"
         ]
       },
       "give": [
         {
-          "id": "12519",
-          "n": "Luther Burden III",
+          "id": "9488",
+          "n": "Jaxon Smith-Njigba",
           "p": "WR",
-          "t": "CHI",
-          "v": 4336,
-          "pr": 10,
-          "trend": 849,
-          "trendPct": 0.24,
-          "status": null,
-          "sidelined": false,
-          "tag": "sell_high",
-          "tagBy": "research",
-          "form": {
-            "g": 10,
-            "ppg": 15,
-            "proj": 12.6,
-            "perf": 1.19,
-            "snap": 59,
-            "tgtShare": 22,
-            "tpg": 6.9,
-            "touches": null,
-            "rz": 1.3
-          }
-        },
-        {
-          "id": "12506",
-          "n": "Harold Fannin Jr.",
-          "p": "TE",
-          "t": "CLE",
-          "v": 3368,
-          "pr": 5,
-          "trend": 791,
-          "trendPct": 0.31,
-          "status": null,
-          "sidelined": false,
-          "tag": "sell_high",
-          "tagBy": "research",
-          "form": {
-            "g": 10,
-            "ppg": 12.2,
-            "proj": 10.8,
-            "perf": 1.14,
-            "snap": 87,
-            "tgtShare": 20,
-            "tpg": 6.2,
-            "touches": null,
-            "rz": 0.4
-          }
-        }
-      ],
-      "get": [
-        {
-          "id": "8130",
-          "n": "Trey McBride",
-          "p": "TE",
-          "t": "ARI",
-          "v": 6231,
-          "pr": 2,
-          "trend": -467,
-          "trendPct": -0.07,
+          "t": "SEA",
+          "v": 10687,
+          "pr": 1,
+          "trend": 447,
+          "trendPct": 0.04,
           "status": null,
           "sidelined": false,
           "tag": null,
           "tagBy": null,
           "form": {
             "g": 11,
-            "ppg": 16.9,
-            "proj": 15.9,
-            "perf": 1.06,
-            "snap": 90,
-            "tgtShare": 29,
-            "tpg": 10.3,
+            "ppg": 28,
+            "proj": 22.8,
+            "perf": 1.23,
+            "snap": 85,
+            "tgtShare": 37,
+            "tpg": 10.6,
             "touches": null,
-            "rz": 2
-          }
-        },
-        {
-          "id": "5849",
-          "n": "Kyler Murray",
-          "p": "QB",
-          "t": "MIN",
-          "v": 1050,
-          "pr": 40,
-          "trend": -1473,
-          "trendPct": -0.58,
-          "status": "Out",
-          "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "research",
-          "form": {
-            "g": 6,
-            "ppg": 14.5,
-            "proj": 19.6,
-            "perf": 0.74,
-            "snap": 86,
-            "tgtShare": null,
-            "tpg": null,
-            "touches": null,
-            "rz": 0.7
-          }
-        }
-      ],
-      "value": {
-        "give": 7704,
-        "get": 7281,
-        "giveAdj": 7030,
-        "getAdj": 7071,
-        "diffPct": 0.007,
-        "fair": true,
-        "verdict": "Even"
-      },
-      "you": {
-        "gainPct": 3.8,
-        "changes": {
-          "in": [
-            {
-              "n": "Trey McBride",
-              "slot": "TE"
-            },
-            {
-              "n": "Tetairoa McMillan",
-              "slot": "FLEX"
-            }
-          ],
-          "out": [
-            {
-              "n": "Isaiah Likely",
-              "slot": "TE"
-            },
-            {
-              "n": "Luther Burden III",
-              "slot": "FLEX"
-            }
-          ]
-        },
-        "drop": null
-      },
-      "them": {
-        "gainPct": 1.3
-      },
-      "headline": "Flip two hot, inconsistently-used pieces (Burden, Fannin) for a true TE1 in Trey McBride plus a QB lottery ticket",
-      "summary": "Luther Burden III and Harold Fannin Jr. are both outproducing modest roles and trending up in value; package them for McBride, who solves your thin TE spot with a workhorse instead of a hot streak.",
-      "confidence": "medium",
-      "why": {
-        "give": [
-          "Luther Burden III is at 15.0 ppg against a 12.6 projection (1.19x) on only a 59% snap share and 22% target share",
-          "Harold Fannin Jr. is at 12.2 ppg against a 10.8 projection (1.14x), up 31% in value over 30 days — sell before that cools",
-          "Burden's role has been inconsistent all season, repeatedly out-produced in snaps by teammates in Chicago's receiver room"
-        ],
-        "get": [
-          "Trey McBride is a true workhorse at 90% snaps and a 29% target share — the volume, not a hot streak, drives his production",
-          "Kyler Murray is a near-free speculative stash while hurt; if he resets as a starter later, the cost here was minimal"
-        ],
-        "you": [
-          "Trey McBride starts immediately at TE and Tetairoa McMillan moves into the lineup, a clean two-starter upgrade",
-          "You turn two bench-tier, trend-dependent assets into the best tight end available on the market"
-        ],
-        "them": [
-          "Mother Theresa's child is thin at QB/RB and deep at TE/WR — they can afford to move their TE1 for immediate help at your excess positions",
-          "Burden and Fannin are productive right now, which is exactly the sales pitch a thin-at-the-position team wants to hear"
-        ],
-        "experts": [
-          "McBride became the first TE with back-to-back 100-catch seasons, and Arizona has publicly refused Denver's trade inquiry for him (CBS Sports, Heavy.com)",
-          "Burden has been inconsistent in Chicago's pass game, including a Week-3 game where he was 'again out-produced by Kalif Raymond' (NBC Sports)",
-          "Murray was released by Arizona, signed a one-year deal in Minnesota, then suffered a Grade 2 strain in early November — a real but cheap gamble (Fox News, Heavy.com)"
-        ]
-      },
-      "risks": [
-        "Murray is currently out and Minnesota's QB competition behind him remains unsettled, so this piece of the deal may never pay off",
-        "Arizona's public refusal to trade McBride means this partner would be moving a true cornerstone, not just a hot name — may be a tough sell"
-      ],
-      "sources": [
-        {
-          "title": "Broncos Trade Pitch Lands $76 Million All-Pro Tight End",
-          "url": "https://heavy.com/sports/nfl/denver-broncos/trade-pitch-tight-end-trey-mcbride/"
-        },
-        {
-          "title": "Bears' Luther Burden: Again out-produced by Kalif Raymond",
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-09-20/luther-burden-again-out-produced-by-kalif-raymond"
-        },
-        {
-          "title": "Kyler Murray signs with Vikings, creates QB competition with JJ McCarthy after Cardinals release",
-          "url": "https://www.foxnews.com/sports/kyler-murray-signs-vikings-creates-qb-competition-jj-mccarthy-after-cardinals-release-reports.amp"
-        }
-      ]
-    },
-    {
-      "id": "g48rx",
-      "partner": {
-        "roster_id": 8,
-        "name": "Beat My Kids Tour 2026",
-        "user": "davemyos",
-        "record": "9-2",
-        "thin": [
-          "TE",
-          "WR"
-        ],
-        "deep": [
-          "QB",
-          "RB"
-        ]
-      },
-      "give": [
-        {
-          "id": "13345",
-          "n": "Jonah Coleman",
-          "p": "RB",
-          "t": "DEN",
-          "v": 3661,
-          "pr": 11,
-          "trend": 1677,
-          "trendPct": 0.85,
-          "status": null,
-          "sidelined": false,
-          "tag": "sell_high",
-          "tagBy": "research",
-          "form": {
-            "g": 6,
-            "ppg": 16.3,
-            "proj": 9.8,
-            "perf": 1.65,
-            "snap": 57,
-            "tgtShare": 11,
-            "tpg": 3.2,
-            "touches": 14.7,
-            "rz": 3
+            "rz": 1.2
           }
         },
         {
@@ -468,9 +267,9 @@
           "n": "2029 1st",
           "p": "PICK",
           "t": "own",
-          "v": 1936,
+          "v": 1931,
           "pr": null,
-          "trend": -29,
+          "trend": -14,
           "trendPct": -0.01,
           "status": null,
           "sidelined": false,
@@ -486,78 +285,86 @@
       ],
       "get": [
         {
-          "id": "6813",
-          "n": "Jonathan Taylor",
+          "id": "9221",
+          "n": "Jahmyr Gibbs",
           "p": "RB",
-          "t": "IND",
-          "v": 3926,
-          "pr": 9,
-          "trend": -1911,
-          "trendPct": -0.33,
+          "t": "DET",
+          "v": 10796,
+          "pr": 1,
+          "trend": 887,
+          "trendPct": 0.09,
           "status": null,
           "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "research",
+          "tag": null,
+          "tagBy": null,
           "form": {
             "g": 11,
-            "ppg": 16.4,
-            "proj": 18.7,
-            "perf": 0.88,
-            "snap": 75,
-            "tgtShare": 13,
-            "tpg": 4.1,
-            "touches": 20,
-            "rz": 3.1
+            "ppg": 30.9,
+            "proj": 25,
+            "perf": 1.23,
+            "snap": 76,
+            "tgtShare": 17,
+            "tpg": 5.7,
+            "touches": 26.6,
+            "rz": 6
           }
         },
         {
-          "id": "7553",
-          "n": "Kyle Pitts Sr.",
-          "p": "TE",
-          "t": "ATL",
-          "v": 1829,
-          "pr": 12,
-          "trend": -357,
-          "trendPct": -0.16,
+          "id": "11646",
+          "n": "Jalen Coker",
+          "p": "WR",
+          "t": "CAR",
+          "v": 1775,
+          "pr": 43,
+          "trend": -647,
+          "trendPct": -0.27,
           "status": null,
           "sidelined": false,
           "tag": "buy_low",
-          "tagBy": "research",
+          "tagBy": "numbers",
           "form": {
             "g": 10,
-            "ppg": 8,
-            "proj": 8.7,
-            "perf": 0.92,
-            "snap": 61,
-            "tgtShare": 15,
-            "tpg": 4.2,
+            "ppg": 13.1,
+            "proj": 13.5,
+            "perf": 0.97,
+            "snap": 74,
+            "tgtShare": 20,
+            "tpg": 6.7,
             "touches": null,
-            "rz": 0.8
+            "rz": 1.1
           }
         }
       ],
       "value": {
-        "give": 5597,
-        "get": 5755,
-        "giveAdj": 5210,
-        "getAdj": 5389,
-        "diffPct": 0.046,
+        "give": 12618,
+        "get": 12571,
+        "giveAdj": 12232,
+        "getAdj": 12216,
+        "diffPct": -0.001,
         "fair": true,
-        "verdict": "Slightly in your favor"
+        "verdict": "Even"
       },
       "you": {
-        "gainPct": 0,
+        "gainPct": -0.3,
         "changes": {
           "in": [
             {
-              "n": "Jonathan Taylor",
+              "n": "Jahmyr Gibbs",
               "slot": "RB"
+            },
+            {
+              "n": "Luther Burden III",
+              "slot": "FLEX"
             }
           ],
           "out": [
             {
               "n": "Jonah Coleman",
               "slot": "RB"
+            },
+            {
+              "n": "Jaxon Smith-Njigba",
+              "slot": "WR"
             }
           ]
         },
@@ -565,192 +372,180 @@
           "id": "11199",
           "n": "Emari Demercado",
           "p": "RB",
-          "v": 94
+          "v": 0
         }
       },
       "them": {
-        "gainPct": -0.3
+        "gainPct": 0.2
       },
-      "headline": "Sell Jonah Coleman at his statistical peak for a workhorse in Jonathan Taylor plus a Kyle Pitts flier",
-      "summary": "Jonah Coleman's per-game output is running well ahead of a still-timeshare role in Denver; cash him in now with a far-off pick for Jonathan Taylor, whose full workload hasn't changed even though his price has dropped, plus Kyle Pitts as a flier.",
+      "headline": "Spend your deepest WR spot and a far-off 2029 1st on the clearest workhorse in football",
+      "summary": "Jaxon Smith-Njigba is excellent, but you're deep at WR and thin at RB; Jahmyr Gibbs is the league's clearest bell-cow back and comes with minimal competition for volume.",
       "confidence": "high",
       "why": {
         "give": [
-          "Jonah Coleman is at 16.3 ppg against a 9.8 projection (1.65x) on a 57% snap share and just 14.7 touches a game, up 85% in value over 30 days",
-          "His role is real and growing as J.K. Dobbins fades, but it's still a timeshare — his goal-line work is contested, and that per-game pace is well ahead of what a part-time role sustains",
-          "A 2029 1st is three drafts away and priced at 1,936 — distant equity you can turn into production now"
+          "Smith-Njigba is elite (28 ppg, 37% target share), but he's one of several rostered receivers you'd call a starter — your single deepest position.",
+          "A 2029 1st is three drafts away, low-certainty value compared to a workhorse back available now."
         ],
         "get": [
-          "Jonathan Taylor is at 16.4 ppg against an 18.7 projection (0.88x) but still logged a 79.2% snap share in Week 8, his role intact",
-          "His value is down 33% over 30 days on quieter box scores, not a lost job — a textbook buy-low",
-          "Kyle Pitts is a secondary piece at 92% of his projection, a cheap add at a position you're thin at"
+          "Gibbs is averaging 26.6 touches and 6.0 red-zone looks per game through 11 games this season — a clear bell-cow role, not a committee.",
+          "Coker adds a buy-low flier: a locked-in 20% target share as Carolina's primary slot receiver, down 27% in 30 days."
         ],
         "you": [
-          "Jonathan Taylor steps directly into your RB1 spot, addressing your thinnest position with a true workhorse",
-          "You lock in Coleman's peak price instead of betting his current pace holds once Denver's backfield picture settles"
+          "Gibbs takes over your starting RB spot outright; Luther Burden III slides to flex in JSN's place — directly fixes your thinnest position with a top-two dynasty back."
         ],
         "them": [
-          "Your trade partner is 9-2 and thin at TE/WR, deep at QB/RB — they can spend a spare runner and banked pick on need",
-          "Coleman still carries name value from his rookie-draft hype even with his current role buried, which is what makes him sellable"
+          "The Galactic Empire are already deep at RB, but giving up Gibbs for an alpha WR in Smith-Njigba is the kind of 1-for-1 star swap contenders make; the far-off 2029 1st costs them little now."
         ],
         "experts": [
-          "Coleman has established himself as Denver's lead back as J.K. Dobbins has faded (13 yards on 7 carries in Week 8, 4 carries in Week 9), per Draftsharks",
-          "He posted a career-high 58-of-75 snap share in his biggest game, but his goal-line role is still contested — Dobbins scored from the 1-yard line in a recent game",
-          "PFF logged Taylor at a 79.2% offensive snap share in Week 8, his largest share since Week 3, despite a quieter box score (Draftsharks)",
-          "Atlanta has franchise-tagged Pitts for 2026 and GM Ian Cunningham says the team will 'listen' on calls, but no trade has happened — he remains in Atlanta's rotation (AJC)"
+          "Detroit OC Drew Petzing said the staff doesn't track Gibbs' workload precisely and will lean on how he feels, not a hard cap — 'he probably wants more,' Petzing said.",
+          "Panthers coverage has Coker locked in as the primary slot receiver and No. 2 overall WR behind Tetairoa McMillan for Bryce Young."
         ]
       },
       "risks": [
-        "Coleman's role is trending the right way for Denver, not fading — if he keeps the job outright this could look like selling too early",
-        "If Indianapolis leans further into a run-committee in blowout wins, Taylor's touches could keep shrinking even with his snap share intact",
-        "Pitts carries real trade-rumor noise; if Atlanta deals him mid-season his target share could shift in a way you can't predict yet"
+        "A workload this heavy raises real wear-and-tear concern beyond this season, even with no current injury.",
+        "Giving up a 2029 1st means less flexibility in a draft three years out, though this league's 1sts have hit well historically (4% bust rate)."
       ],
       "sources": [
         {
-          "title": "Jonah Coleman established himself as lead RB",
-          "url": "https://www.draftsharks.com/fantasy-football-news/84082/jonah-coleman-established-himself-as-lead-rb"
+          "title": "Lions coach sends clear message on Jahmyr Gibbs' workload",
+          "url": "https://heavy.com/sports/nfl/detroit-lions/jahmyr-gibbs-workload-petzing/"
         },
         {
-          "title": "Jonathan Taylor's quiet Week 8 didn't mark a change in role",
-          "url": "https://www.draftsharks.com/fantasy-football-news/83889/jonathan-taylors-quiet-week-8-didnt-mark-change-in-role"
+          "title": "Detroit Lions OC Drew Petzing says Jahmyr Gibbs will be ready, praises Isiah Pacheco",
+          "url": "https://www.clickondetroit.com/sports/2026/08/06/detroit-lions-oc-drew-petzing-says-jahmyr-gibbs-will-be-ready-praises-isiah-pacheco-at-training-camp/"
         },
         {
-          "title": "Trading Kyle Pitts for a draft pick would be a good move for the Falcons",
-          "url": "https://www.ajc.com/sports/2026/04/trading-kyle-pitts-for-a-draft-pick-would-be-a-good-move-for-the-falcons/"
+          "title": "Jalen Coker listed as starting WR",
+          "url": "https://www.thefantasyfootballers.com/news/636209/jalen-coker-listed-as-starting-wr/"
         }
       ]
     },
     {
-      "id": "9afylg",
+      "id": "an5a2w",
       "partner": {
-        "roster_id": 11,
-        "name": "Katseye Dad",
-        "user": "jyouakim",
-        "record": "3-8",
+        "roster_id": 7,
+        "name": "Elite 11 QB camp",
+        "user": "JohnStruyk",
+        "record": "1-11",
         "thin": [
-          "WR",
-          "TE"
+          "RB",
+          "WR"
         ],
         "deep": [
-          "RB",
-          "QB"
+          "QB",
+          "TE"
         ]
       },
       "give": [
         {
-          "id": "11565",
-          "n": "J.J. McCarthy",
-          "p": "QB",
+          "id": "8131",
+          "n": "Isaiah Likely",
+          "p": "TE",
           "t": "NYG",
-          "v": 2172,
-          "pr": 25,
-          "trend": 256,
-          "trendPct": 0.13,
+          "v": 3479,
+          "pr": 5,
+          "trend": 351,
+          "trendPct": 0.11,
           "status": null,
           "sidelined": false,
           "tag": "sell_high",
           "tagBy": "research",
           "form": {
-            "g": 6,
-            "ppg": 13.7,
-            "proj": 12,
-            "perf": 1.14,
-            "snap": 63,
-            "tgtShare": null,
-            "tpg": null,
+            "g": 11,
+            "ppg": 15.5,
+            "proj": 12.2,
+            "perf": 1.27,
+            "snap": 77,
+            "tgtShare": 24,
+            "tpg": 7.7,
             "touches": null,
-            "rz": 0.2
+            "rz": 1.1
           }
         },
         {
-          "id": "7567",
-          "n": "Kenny Gainwell",
+          "id": "11586",
+          "n": "Blake Corum",
           "p": "RB",
-          "t": "TB",
-          "v": 1228,
-          "pr": 45,
-          "trend": 268,
-          "trendPct": 0.28,
+          "t": "LAR",
+          "v": 2949,
+          "pr": 18,
+          "trend": 1011,
+          "trendPct": 0.52,
           "status": null,
           "sidelined": false,
           "tag": "sell_high",
           "tagBy": "research",
           "form": {
-            "g": 10,
-            "ppg": 7.4,
-            "proj": 8.3,
-            "perf": 0.88,
-            "snap": 38,
-            "tgtShare": 10,
-            "tpg": 2.6,
-            "touches": 8.6,
-            "rz": 1
+            "g": 11,
+            "ppg": 13.1,
+            "proj": 8.7,
+            "perf": 1.51,
+            "snap": 37,
+            "tgtShare": 6,
+            "tpg": 2.2,
+            "touches": 13.6,
+            "rz": 2
           }
         }
       ],
       "get": [
         {
-          "id": "13346",
-          "n": "Denzel Boston",
+          "id": "4037",
+          "n": "Chris Godwin Jr.",
           "p": "WR",
-          "t": "CLE",
-          "v": 2315,
-          "pr": 29,
-          "trend": -422,
-          "trendPct": -0.15,
-          "status": "Questionable",
+          "t": "TB",
+          "v": 845,
+          "pr": 86,
+          "trend": -451,
+          "trendPct": -0.35,
+          "status": null,
           "sidelined": false,
           "tag": "buy_low",
-          "tagBy": "research",
+          "tagBy": "numbers",
           "form": {
-            "g": 10,
-            "ppg": 11.1,
-            "proj": 10.1,
-            "perf": 1.11,
-            "snap": 90,
-            "tgtShare": 20,
-            "tpg": 6.3,
+            "g": 11,
+            "ppg": 6.5,
+            "proj": 10,
+            "perf": 0.65,
+            "snap": 84,
+            "tgtShare": 16,
+            "tpg": 4.5,
             "touches": null,
-            "rz": 1
+            "rz": 0.5
           }
         },
         {
-          "id": "13272",
-          "n": "Carson Beck",
-          "p": "QB",
-          "t": "ARI",
-          "v": 1117,
-          "pr": 37,
-          "trend": -289,
-          "trendPct": -0.21,
-          "status": "Out",
+          "id": "pick_2027_1_7",
+          "n": "2027 1st (Early)",
+          "p": "PICK",
+          "t": "own",
+          "v": 5132,
+          "pr": null,
+          "trend": 73,
+          "trendPct": 0.01,
+          "status": null,
           "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "research",
-          "form": {
-            "g": 1,
-            "ppg": 3.5,
-            "proj": 13.1,
-            "perf": 0.27,
-            "snap": 100,
-            "tgtShare": null,
-            "tpg": null,
-            "touches": null,
-            "rz": 0
-          }
+          "tag": null,
+          "tagBy": null,
+          "form": null,
+          "isPick": true,
+          "season": 2027,
+          "round": 1,
+          "slot": "early",
+          "from": 7
         }
       ],
       "value": {
-        "give": 3400,
-        "get": 3432,
-        "giveAdj": 3154,
-        "getAdj": 3209,
-        "diffPct": 0.024,
+        "give": 6428,
+        "get": 5977,
+        "giveAdj": 5838,
+        "getAdj": 5808,
+        "diffPct": -0.006,
         "fair": true,
         "verdict": "Even"
       },
       "you": {
-        "gainPct": 0,
+        "gainPct": 1.2,
         "changes": {
           "in": [],
           "out": []
@@ -758,61 +553,57 @@
         "drop": null
       },
       "them": {
-        "gainPct": 6.5
+        "gainPct": 22.5
       },
-      "headline": "Cash in a hot backup QB and a bench RB for a buy-low rookie WR, with a cheap speculative QB flier thrown in",
-      "summary": "J.J. McCarthy is producing well as the Giants' new starter, but he's pure backup value on your deep QB bench; package him and Kenny Gainwell for Denzel Boston's buy-low role plus a speculative add in Carson Beck.",
+      "headline": "Sell a free-agent-hype TE and a backup RB's TD binge for a cheap Godwin and an early 1st",
+      "summary": "Likely and Corum are both priced off a hot recent stretch; a 1-11 rebuilder will pay an early 2027 first plus a buy-low Godwin for them now.",
       "confidence": "medium",
       "why": {
         "give": [
-          "J.J. McCarthy is at 13.7 ppg against a 12.0 projection (1.14x) and has won the Giants' starting job outright, up 13% in value over 30 days",
-          "Kenny Gainwell is at 7.4 ppg against an 8.3 projection but trending up 28% in value on touchdown-fueled weeks, not role growth"
+          "Likely is producing like a top TE (15.5 ppg, 1.27x projection) on a new $40M deal, but Giants rookie QB Jaxson Dart's offense is unproven and the price has already run up.",
+          "Corum is at 1.51x projection almost entirely off a touchdown stretch while still at just 37% snaps and a 6% target share behind Kyren Williams — role hasn't changed."
         ],
         "get": [
-          "Denzel Boston is at 90% snaps and a 20% target share, the Browns' clear No. 1 receiving option, down 15% in value on recent quiet games",
-          "Carson Beck took over as Arizona's starter after Kyler Murray's release, but is currently out and the exact cause isn't confirmed — treat this piece as a cheap, speculative flier rather than a settled buy-low"
+          "Godwin is still on the field at an 84% snap share and 16% target share, but hasn't found the end zone this season despite real red-zone usage — touchdown luck more than a lost role.",
+          "An early 2027 1st is this league's highest-hit-rate asset: first-rounders here have busted only 4% of the time and include three of its best picks ever."
         ],
         "you": [
-          "You're already deep at QB with Caleb Williams, Drake Maye and Tyler Shough, so McCarthy is pure sell-high depth",
-          "Gainwell is buried behind Tampa Bay's lead back; neither piece you're sending starts for you"
+          "Neither Likely nor Corum starts for you today, so this is pure value — you add a 2027 early 1st without touching your lineup."
         ],
         "them": [
-          "Katseye Dad is 3-8 and thin at WR/TE, deep at RB/QB — a rebuild-mode team collecting a real starting-caliber backup QB and a complementary RB",
-          "McCarthy's hot recent stretch is the exact selling point a thin-at-QB rebuilder wants to hear"
+          "Elite 11 QB camp is 1-11 and thin at RB/WR; Corum gives them an immediate complementary back and Likely's name still carries value even at their deep position."
         ],
         "experts": [
-          "McCarthy was named the Giants' starter over Jameis Winston in October and played through a hip injury in a Week-11 win over Philadelphia (ABC7NY)",
-          "Boston was listed as the Browns' No. 1 WR on the early depth chart and has repeatedly led the team in receiving (NBC Sports)",
-          "Beck had moved up to Arizona's QB1 job before his most recent absence; the cause of his current out designation hasn't been reported clearly, so this piece of the deal is a lottery ticket, not a core value add"
+          "Giants SI coverage frames Likely as a $40M 'lead tight end' addition, with sharps split on whether that offense supports it in year one.",
+          "Tampa Bay's receiver room has fellow WR Emeka Egbuka drawing more of the slot targets this season — part of why Godwin's price has slipped despite staying on the field."
         ]
       },
       "risks": [
-        "If the Giants keep winning with McCarthy, you'll be watching a legitimate starter produce for someone else",
-        "Boston's rookie role could cool if Cleveland's passing volume dips in the final stretch of the season",
-        "Beck's current situation in Arizona is unresolved — if he's hurt or has lost the job outright, that piece of the trade is worth little"
+        "If Giants rookie QB Jaxson Dart's offense clicks, Likely's price only goes up from here.",
+        "If Egbuka keeps the slot role, Godwin's target share has less room to grow back even once touchdown luck turns."
       ],
       "sources": [
         {
-          "title": "Giants QB J.J. McCarthy says he'll be fine after big hit injures hip",
-          "url": "https://abc7ny.com/post/giants-qb-jj-mccarthy-says-hell-fine-big-hit-injures-hip/20025105/"
+          "title": "Giants Country: Isaiah Likely, Jaxson Dart, Matt Nagy offense",
+          "url": "https://www.si.com/nfl/giants/onsi/isaiah-likely-ny-giants-jaxson-dart-matt-nagy-offense-01kz7xmbvqft"
         },
         {
-          "title": "Boston listed as No. 1 WR on early depth chart",
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-08-11/boston-listed-as-no-1-wr-on-early-depth-chart"
+          "title": "Beat: Rams need more from Blake Corum",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-10-02/beat-rams-need-more-from-blake-corum"
         },
         {
-          "title": "Kyler Murray signs with Vikings, creates QB competition with JJ McCarthy after Cardinals release",
-          "url": "https://www.foxnews.com/sports/kyler-murray-signs-vikings-creates-qb-competition-jj-mccarthy-after-cardinals-release-reports.amp"
+          "title": "Chris Godwin Jr.'s diminished role with the Bucs",
+          "url": "https://www.yardbarker.com/nfl/articles/chris_godwin_jrs_diminished_role_with_the_bucs/s1_17102_44456324"
         }
       ]
     },
     {
-      "id": "we00cg",
+      "id": "g746ab",
       "partner": {
         "roster_id": 6,
         "name": "28AllDay",
         "user": "28AllDay",
-        "record": "7-4",
+        "record": "8-4",
         "thin": [
           "WR",
           "RB"
@@ -828,24 +619,24 @@
           "n": "Tank Dell",
           "p": "WR",
           "t": "HOU",
-          "v": 1239,
+          "v": 1258,
           "pr": 60,
-          "trend": 61,
-          "trendPct": 0.05,
+          "trend": 129,
+          "trendPct": 0.11,
           "status": null,
           "sidelined": false,
           "tag": "sell_high",
           "tagBy": "research",
           "form": {
-            "g": 4,
-            "ppg": 10.7,
-            "proj": 5,
-            "perf": 2.14,
-            "snap": 41,
-            "tgtShare": 14,
-            "tpg": 4.5,
+            "g": 5,
+            "ppg": 10.6,
+            "proj": 5.4,
+            "perf": 1.98,
+            "snap": 43,
+            "tgtShare": 15,
+            "tpg": 4.8,
             "touches": null,
-            "rz": 0.3
+            "rz": 0.4
           }
         },
         {
@@ -853,62 +644,87 @@
           "n": "Savion Williams",
           "p": "WR",
           "t": "GB",
-          "v": 309,
-          "pr": 111,
-          "trend": 66,
-          "trendPct": 0.27,
+          "v": 338,
+          "pr": 107,
+          "trend": -120,
+          "trendPct": -0.26,
           "status": null,
           "sidelined": false,
           "tag": "sell_high",
           "tagBy": "research",
           "form": {
-            "g": 5,
-            "ppg": 7.4,
-            "proj": 4.1,
-            "perf": 1.83,
-            "snap": 51,
-            "tgtShare": 8,
+            "g": 6,
+            "ppg": 6.7,
+            "proj": 4,
+            "perf": 1.65,
+            "snap": 54,
+            "tgtShare": 9,
             "tpg": 3,
             "touches": null,
-            "rz": 0.6
+            "rz": 0.5
           }
         }
       ],
       "get": [
         {
-          "id": "5846",
-          "n": "DK Metcalf",
+          "id": "11637",
+          "n": "Keon Coleman",
           "p": "WR",
-          "t": "PIT",
-          "v": 1480,
-          "pr": 49,
-          "trend": -540,
-          "trendPct": -0.27,
+          "t": "BUF",
+          "v": 960,
+          "pr": 82,
+          "trend": -464,
+          "trendPct": -0.33,
           "status": null,
           "sidelined": false,
           "tag": "buy_low",
-          "tagBy": "research",
+          "tagBy": "numbers",
+          "form": {
+            "g": 11,
+            "ppg": 7,
+            "proj": 7.3,
+            "perf": 0.96,
+            "snap": 67,
+            "tgtShare": 13,
+            "tpg": 3.7,
+            "touches": null,
+            "rz": 0.5
+          }
+        },
+        {
+          "id": "7002",
+          "n": "Juwan Johnson",
+          "p": "TE",
+          "t": "NO",
+          "v": 788,
+          "pr": 33,
+          "trend": -356,
+          "trendPct": -0.31,
+          "status": "Out",
+          "sidelined": false,
+          "tag": "buy_low",
+          "tagBy": "numbers",
           "form": {
             "g": 10,
-            "ppg": 9.5,
-            "proj": 11.7,
-            "perf": 0.81,
-            "snap": 90,
-            "tgtShare": 22,
-            "tpg": 7.4,
+            "ppg": 8.6,
+            "proj": 10.3,
+            "perf": 0.84,
+            "snap": 62,
+            "tgtShare": 12,
+            "tpg": 4.3,
             "touches": null,
-            "rz": 0.4
+            "rz": 0.7
           }
         }
       ],
       "value": {
-        "give": 1548,
-        "get": 1480,
-        "giveAdj": 1486,
-        "getAdj": 1480,
-        "diffPct": -0.004,
+        "give": 1596,
+        "get": 1748,
+        "giveAdj": 1528,
+        "getAdj": 1590,
+        "diffPct": 0.049,
         "fair": true,
-        "verdict": "Even"
+        "verdict": "Slightly in your favor"
       },
       "you": {
         "gainPct": 0,
@@ -916,51 +732,208 @@
           "in": [],
           "out": []
         },
-        "drop": null
+        "drop": {
+          "id": "11199",
+          "n": "Emari Demercado",
+          "p": "RB",
+          "v": 0
+        }
       },
       "them": {
-        "gainPct": -0.1
+        "gainPct": 0.1
       },
-      "headline": "Sell Tank Dell's touchdown spike and a buried bench WR for a still-featured Metcalf in a red-zone drought",
-      "summary": "Tank Dell's big game is an outlier off a long injury layoff, and Savion Williams is firmly the Packers' No. 3 option; turn both into DK Metcalf, whose role hasn't shrunk even though his scoring has.",
-      "confidence": "high",
+      "headline": "Flip two fragile sell-highs for a buy-low Bills WR the front office is still backing",
+      "summary": "Dell and Savion Williams are both overproducing thin roles; send them to a WR-needy team for Keon Coleman, who Buffalo's GM has publicly recommitted to, plus Saints TE depth.",
+      "confidence": "medium",
       "why": {
         "give": [
-          "Tank Dell is at 10.7 ppg against a 5.0 projection (2.14x), driven by his first touchdown in 687 days, two games off a long knee injury",
-          "Savion Williams is a clear No. 3 receiver in Green Bay behind Christian Watson and Matthew Golden, with no touchdowns yet in 2026"
+          "Dell is at 1.98x projection on just a 43% snap share coming back from the ACL/dislocated knee that cost him 2025 — role can't support the price.",
+          "Savion Williams is at 1.65x projection on a 54% snap, 9% target share as Green Bay's No. 3 receiver — touchdown variance more than a real role."
         ],
         "get": [
-          "DK Metcalf is at 90% snaps and a 22% target share, tied for Pittsburgh's team lead, despite a 0.81x performance and -27% 30-day trend",
-          "He's gone back-to-back games without a red-zone target, per CBS Sports — a touchdown drought, not a lost role"
+          "Coleman's role is intact (67% snaps) and Bills GM Brandon Beane publicly said the team 'hit the reset button' on him and shut down outside trade interest this offseason.",
+          "Juwan Johnson adds TE depth (62% snaps, 12% target share when healthy) at a thin position for you, even though he's dealing with a current injury."
         ],
         "you": [
-          "Neither Dell nor Williams starts for you now; Metcalf is a straight swap into bench WR depth with a much higher ceiling if the red-zone looks turn into scores"
+          "Neither Dell nor Savion Williams starts for you today, so this upgrades bench value and TE depth at no lineup cost."
         ],
         "them": [
-          "28AllDay is 7-4 and thin at WR/RB — Dell's explosive return game and Williams's depth both address an immediate need for a team trying to win now"
+          "28AllDay are thin at WR/RB and deep at TE/QB — Dell and Savion fill their need directly while they deal from their deep TE room."
         ],
         "experts": [
-          "Dell caught a 63-yard touchdown from C.J. Stroud on November 8, his first score in 687 days and just his second game back from a long knee injury (Newsweek, ABC13)",
-          "Williams is described as 'a clear No. 3 receiver' behind Watson and Golden after returning from his own injury (AtoZ Sports)",
-          "Metcalf has gone consecutive games without a red-zone target despite a team-leading target share in Pittsburgh (CBS Sports)"
+          "Beane said the Bills \"hit the reset button\" with Coleman and thinks \"his best year is yet to come,\" and turned down outside trade interest in him.",
+          "Dell has been capped at roughly a 43% snap share across his games back from a serious knee injury, per Texans beat coverage."
         ]
       },
       "risks": [
-        "Dell's touchdown could be the start of real volume, not just a one-game outlier, which would make this look early",
-        "If Pittsburgh's offense keeps starving Metcalf in the red zone for scheme reasons rather than bad luck, the touchdowns may not come back"
+        "Coleman's production has been inconsistent enough that he himself called 2026 'make or break' — this buy-low could just be a correctly priced bust.",
+        "Juwan Johnson is currently out, and there's no confirmed return timeline yet."
       ],
       "sources": [
         {
-          "title": "'Grateful' Tank Dell has 105 receiving yards in 2nd game back from knee injury",
-          "url": "https://abc13.com/post/grateful-tank-dell-has-105-receiving-yards-2nd-game-back-knee-injury/20025415/"
+          "title": "Bills GM Brandon Beane: Keon Coleman 'not giving up on, got to go do it'",
+          "url": "https://www.nfl.com/_amp/bills-gm-brandon-beane-keon-coleman-not-giving-up-on-wr--got-to-go-do-it"
         },
         {
-          "title": "Early returns show Packers getting exactly what they needed from young weapon as injuries change his offensive role",
-          "url": "https://atozsports.com/nfl/green-bay-packers-news/savion-williams-offensive-role/"
+          "title": "Caserio: Tank Dell (knee, IR) close to return",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-09-01/caserio-tank-dell-knee-ir-close-to-return"
+        }
+      ]
+    },
+    {
+      "id": "1mzitg7",
+      "partner": {
+        "roster_id": 2,
+        "name": "Mother Theresa’s child",
+        "user": "paigie123456789",
+        "record": "5-7",
+        "thin": [
+          "QB",
+          "RB"
+        ],
+        "deep": [
+          "TE",
+          "WR"
+        ]
+      },
+      "give": [
+        {
+          "id": "12526",
+          "n": "Tetairoa McMillan",
+          "p": "WR",
+          "t": "CAR",
+          "v": 4331,
+          "pr": 13,
+          "trend": -323,
+          "trendPct": -0.07,
+          "status": null,
+          "sidelined": false,
+          "tag": null,
+          "tagBy": null,
+          "form": {
+            "g": 11,
+            "ppg": 15.1,
+            "proj": 14.6,
+            "perf": 1.03,
+            "snap": 83,
+            "tgtShare": 25,
+            "tpg": 8.5,
+            "touches": null,
+            "rz": 1.1
+          }
+        }
+      ],
+      "get": [
+        {
+          "id": "11624",
+          "n": "Xavier Worthy",
+          "p": "WR",
+          "t": "KC",
+          "v": 1200,
+          "pr": 66,
+          "trend": -127,
+          "trendPct": -0.1,
+          "status": null,
+          "sidelined": false,
+          "tag": "buy_low",
+          "tagBy": "numbers",
+          "form": {
+            "g": 11,
+            "ppg": 7.1,
+            "proj": 9.1,
+            "perf": 0.79,
+            "snap": 81,
+            "tgtShare": 17,
+            "tpg": 5.2,
+            "touches": null,
+            "rz": 0.8
+          }
         },
         {
-          "title": "Steelers' DK Metcalf: Struggles continue",
-          "url": "https://www.cbssports.com/fantasy/football/news/steelers-dk-metcalf-struggles-continue"
+          "id": "pick_2027_1_1",
+          "n": "2027 1st (Mid)",
+          "p": "PICK",
+          "t": "via Pint-Sized Punishers",
+          "v": 3379,
+          "pr": null,
+          "trend": 48,
+          "trendPct": 0.01,
+          "status": null,
+          "sidelined": false,
+          "tag": null,
+          "tagBy": null,
+          "form": null,
+          "isPick": true,
+          "season": 2027,
+          "round": 1,
+          "slot": "mid",
+          "from": 1
+        }
+      ],
+      "value": {
+        "give": 4331,
+        "get": 4579,
+        "giveAdj": 4331,
+        "getAdj": 4339,
+        "diffPct": 0.002,
+        "fair": true,
+        "verdict": "Even"
+      },
+      "you": {
+        "gainPct": 0.2,
+        "changes": {
+          "in": [
+            {
+              "n": "Luther Burden III",
+              "slot": "FLEX"
+            }
+          ],
+          "out": [
+            {
+              "n": "Tetairoa McMillan",
+              "slot": "FLEX"
+            }
+          ]
+        },
+        "drop": null
+      },
+      "them": {
+        "gainPct": 7.7
+      },
+      "headline": "Trade a solid WR3 for a cheap shot at Xavier Worthy's speed plus a 2027 first",
+      "summary": "McMillan is a fine starter on an already-deep WR corps; Worthy is a buy-low speed threat working back from shoulder surgery, and the pick is a quality asset in this league.",
+      "confidence": "medium",
+      "why": {
+        "give": [
+          "McMillan (15.1 ppg, 25% target share) is a fine starter, but he's one of several rostered WRs you'd call a starter — the spot where you have the most spare value."
+        ],
+        "get": [
+          "Worthy is down 10% in 30 days (81% snaps, 17% target share) while working back from a January labrum surgery, but he was full-go by Week 1 and called the rehab a net positive for his game.",
+          "A 2027 1st (mid) adds to a league where first-round picks bust only 4% of the time."
+        ],
+        "you": [
+          "Luther Burden III slides into McMillan's flex spot — no real lineup downside, and you add a WR with explosive upside plus a premium future pick."
+        ],
+        "them": [
+          "Mother Theresa's child are already deep at WR, but McMillan's 83%-snap volume is an immediate plug-and-play upgrade over a diminished Worthy role behind Rashee Rice."
+        ],
+        "experts": [
+          "Chiefs coverage has Worthy entering 2026 'well behind Rashee Rice for the No. 1 receiver role,' which explains the discount even though his per-target explosiveness hasn't disappeared.",
+          "McMillan remains Carolina's clear No. 2 target in a run-first, Bryce Young-led offense."
+        ]
+      },
+      "risks": [
+        "Worthy's range of outcomes is described as wide — a setback with the surgically repaired shoulder would end this quickly.",
+        "Rashee Rice's presence caps Worthy's target share even at full health."
+      ],
+      "sources": [
+        {
+          "title": "Chiefs WR feels pressure to have a better season",
+          "url": "https://www.newsweek.com/sports/nfl/chiefs-wr-feels-pressure-to-have-better-season-12069756"
+        },
+        {
+          "title": "Xavier Worthy: lessons learned rehabbing my shoulder might have been the best thing for me",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/xavier-worthy-lessons-learned-rehabbing-my-shoulder-might-have-been-the-best-thing-for-me"
         }
       ]
     }
@@ -969,10 +942,12 @@
   "review": {
     "checked": true,
     "notes": [
-      "Rewrote the Jonah Coleman trade (g48rx): the original cited a stale September IR stint, but Coleman is actually active and hot — the sell-high case now rests on his 1.65x performance and growing-but-still-contested role as J.K. Dobbins fades.",
-      "Softened the Carson Beck piece in the McCarthy/Boston trade (9afylg): he actually became Arizona's starter after Kyler Murray's release but is currently out for an unconfirmed reason, so it's now framed as a speculative flier rather than a settled buy-low.",
-      "Fixed a source/citation mismatch and an inaccurate risk claim about Minnesota's QB room in the McBride trade (1xs4jxv).",
-      "an5a2w and we00cg checked out as written; no changes."
+      "Reviewer flagged that Jonah Coleman's recent role looks like a real takeover (24 carries, 3 TDs, rising touch count for 4 straight games), not a one-game fluke, so he's no longer a clean sell-high and the Coleman+Loveland-for-McBride/Henry trade was dropped rather than fixed; Loveland was also flagged as a slumping Ethan player being sold, which the rules bar.",
+      "Reviewer flagged the Higgins/Goedert return side of the Burden+Dell trade as resting on stale or possibly mismatched injury sourcing (a 2024 Goedert IR headline, a 2-week-old Higgins update) with no confirmed current timeline for either; dropped that trade and replaced it with Dell+Savion Williams for Keon Coleman+Juwan Johnson, sourced to Buffalo's GM comments instead.",
+      "Added a 5th trade (McMillan for Xavier Worthy + 2027 1st) to replace the two dropped trades and keep the slate at 5.",
+      "Fixed the Chris Godwin rationale: the original cited Baker Mayfield's Week 3 thumb injury, which was over a month stale (he returned in late October) — replaced with his actual current explanation (0 TDs despite usage, Emeka Egbuka taking slot targets).",
+      "Fixed a coaching-staff misattribution on the Gibbs trade (it's Lions OC Drew Petzing, not 'Dan Petzing') and replaced an internally inconsistent touch-total claim with the work file's own form stats.",
+      "Softened the Kenneth Walker 'missed weeks 10, 11, 13' claim to a defensible general statement, and swapped in a better-dated source for Bijan Robinson's August extension."
     ]
   },
   "draft_history": {
@@ -986,118 +961,117 @@
       {
         "round": 1,
         "n": 48,
-        "median": 2911,
-        "early": 3771,
-        "mid": 2584,
-        "late": 2516,
+        "median": 3051,
+        "early": 4067,
+        "mid": 2779,
+        "late": 2454,
         "busts": 4,
         "best": [
-          {
-            "name": "Jaxon Smith-Njigba",
-            "pos": "WR",
-            "season": "2023",
-            "pick": "1.07",
-            "v": 10561
-          },
           {
             "name": "Jahmyr Gibbs",
             "pos": "RB",
             "season": "2023",
             "pick": "1.05",
-            "v": 10472
+            "v": 10796
+          },
+          {
+            "name": "Jaxon Smith-Njigba",
+            "pos": "WR",
+            "season": "2023",
+            "pick": "1.07",
+            "v": 10687
           },
           {
             "name": "Bijan Robinson",
             "pos": "RB",
             "season": "2023",
             "pick": "1.01",
-            "v": 9002
+            "v": 9034
           }
         ],
         "market": {
-          "early": 4903,
-          "mid": 3228,
-          "late": 2513,
-          "any": 2820
+          "early": 5132,
+          "mid": 3379,
+          "late": 2631,
+          "any": 2928
         }
       },
       {
         "round": 2,
         "n": 48,
-        "median": 1205,
-        "early": 1902,
-        "mid": 515,
-        "late": 904,
-        "busts": 27,
+        "median": 1263,
+        "early": 1951,
+        "mid": 536,
+        "late": 1089,
+        "busts": 31,
         "best": [
           {
             "name": "Luther Burden",
             "pos": "WR",
             "season": "2025",
             "pick": "2.01",
-            "v": 4336
+            "v": 4037
           },
           {
             "name": "Jaxson Dart",
             "pos": "QB",
             "season": "2025",
             "pick": "2.02",
-            "v": 4093
+            "v": 3859
           },
           {
             "name": "Devon Achane",
             "pos": "RB",
             "season": "2023",
             "pick": "2.03",
-            "v": 3718
+            "v": 3837
           }
         ],
         "market": {
-          "early": 2039,
-          "mid": 1711,
-          "late": 1457,
-          "any": 1600
+          "early": 2137,
+          "mid": 1794,
+          "late": 1532,
+          "any": 1670
         }
       },
       {
         "round": 3,
         "n": 48,
-        "median": 283,
-        "early": 473,
-        "mid": 71,
-        "late": 299,
-        "busts": 63,
+        "median": 264,
+        "early": 417,
+        "mid": 100,
+        "late": 253,
+        "busts": 65,
         "best": [
           {
             "name": "Bucky Irving",
             "pos": "RB",
             "season": "2024",
             "pick": "3.02",
-            "v": 4386
+            "v": 4884
           },
           {
             "name": "Chase Brown",
             "pos": "RB",
             "season": "2023",
             "pick": "3.03",
-            "v": 3085
+            "v": 2773
           },
           {
             "name": "De'Zhaun Stribling",
             "pos": "WR",
             "season": "2026",
             "pick": "3.07",
-            "v": 1769
+            "v": 1812
           }
         ],
         "market": {
-          "early": 1263,
-          "mid": 1111,
-          "late": 1002,
-          "any": 1076
+          "early": 1332,
+          "mid": 1176,
+          "late": 1050,
+          "any": 1136
         }
       }
     ]
-  },
-  "started": "2026-12-01T18:55:23.643Z"
+  }
 }
