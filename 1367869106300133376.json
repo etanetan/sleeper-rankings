@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "status": "running",
+  "status": "ready",
   "league_id": "1367869106300133376",
   "league_name": "FCFFL",
   "season": "2026",
-  "week": 12,
-  "generated": "2026-11-24T14:07:35.030Z",
+  "week": 13,
+  "generated": "2026-12-01T14:10:13.286Z",
   "values_source": {
     "name": "FantasyCalc",
     "url": "https://fantasycalc.com",
     "api": "https://api.fantasycalc.com/values/current?isDynasty=false&numQbs=1&numTeams=12&ppr=1",
-    "fetched": "2026-11-24T14:00:37.499Z"
+    "fetched": "2026-12-01T13:54:44.662Z"
   },
   "me": {
     "name": "Young Blood",
-    "record": "2-9",
+    "record": "3-9",
     "thin": [
       "TE",
       "RB"
@@ -26,119 +26,160 @@
   },
   "trades": [
     {
-      "id": "awdacw",
+      "id": "1o6t815",
       "partner": {
-        "roster_id": 1,
-        "name": "Mad Cows",
-        "user": "davemyos",
-        "record": "7-4",
+        "roster_id": 9,
+        "name": "Ben Hur Returns",
+        "user": "BenHur",
+        "record": "2-10",
         "thin": [
-          "TE",
-          "QB"
+          "QB",
+          "TE"
         ],
         "deep": [
-          "WR",
-          "RB"
+          "RB",
+          "WR"
         ]
       },
       "give": [
+        {
+          "id": "2449",
+          "n": "Stefon Diggs",
+          "p": "WR",
+          "t": "WAS",
+          "v": 1848,
+          "pr": 26,
+          "trend": 323,
+          "trendPct": 0.21,
+          "status": null,
+          "sidelined": false,
+          "tag": "sell_high",
+          "tagBy": "numbers",
+          "form": {
+            "g": 10,
+            "ppg": 13.3,
+            "proj": 11.6,
+            "perf": 1.14,
+            "snap": 61,
+            "tgtShare": 23,
+            "tpg": 7.2,
+            "touches": null,
+            "rz": 0.9
+          }
+        },
         {
           "id": "9500",
           "n": "Josh Downs",
           "p": "WR",
           "t": "KC",
-          "v": 1427,
-          "pr": 29,
-          "trend": 939,
-          "trendPct": 1.92,
+          "v": 1197,
+          "pr": 30,
+          "trend": 571,
+          "trendPct": 0.91,
           "status": null,
           "sidelined": false,
           "tag": "sell_high",
-          "tagBy": "research",
+          "tagBy": "numbers",
           "form": {
-            "g": 11,
-            "ppg": 9.1,
-            "proj": 10.7,
-            "perf": 0.85,
-            "snap": 69,
-            "tgtShare": 19,
-            "tpg": 6.1,
+            "g": 12,
+            "ppg": 8.5,
+            "proj": 10.3,
+            "perf": 0.83,
+            "snap": 67,
+            "tgtShare": 18,
+            "tpg": 5.9,
             "touches": null,
-            "rz": 0.7
-          }
-        },
-        {
-          "id": "1166",
-          "n": "Kirk Cousins",
-          "p": "QB",
-          "t": "MIN",
-          "v": 896,
-          "pr": 12,
-          "trend": 403,
-          "trendPct": 0.82,
-          "status": null,
-          "sidelined": false,
-          "tag": "sell_high",
-          "tagBy": "research",
-          "form": {
-            "g": 11,
-            "ppg": 21.2,
-            "proj": 18.3,
-            "perf": 1.16,
-            "snap": 98,
-            "tgtShare": null,
-            "tpg": null,
-            "touches": null,
-            "rz": 0.3
+            "rz": 0.8
           }
         }
       ],
       "get": [
         {
-          "id": "7525",
-          "n": "DeVonta Smith",
+          "id": "10229",
+          "n": "Rashee Rice",
           "p": "WR",
-          "t": "PHI",
-          "v": 2122,
-          "pr": 23,
-          "trend": -510,
-          "trendPct": -0.19,
+          "t": "KC",
+          "v": 2165,
+          "pr": 25,
+          "trend": -531,
+          "trendPct": -0.2,
           "status": null,
           "sidelined": false,
           "tag": "buy_low",
-          "tagBy": "research",
+          "tagBy": "numbers",
           "form": {
-            "g": 5,
-            "ppg": 15.6,
-            "proj": 14.3,
-            "perf": 1.09,
-            "snap": 85,
-            "tgtShare": 36,
-            "tpg": 10.6,
+            "g": 9,
+            "ppg": 10.5,
+            "proj": 13.8,
+            "perf": 0.76,
+            "snap": 59,
+            "tgtShare": 17,
+            "tpg": 5.4,
             "touches": null,
-            "rz": 0.6
+            "rz": 1
+          }
+        },
+        {
+          "id": "7553",
+          "n": "Kyle Pitts Sr.",
+          "p": "TE",
+          "t": "ATL",
+          "v": 553,
+          "pr": 14,
+          "trend": -260,
+          "trendPct": -0.32,
+          "status": null,
+          "sidelined": false,
+          "tag": "buy_low",
+          "tagBy": "numbers",
+          "form": {
+            "g": 11,
+            "ppg": 7.7,
+            "proj": 8.7,
+            "perf": 0.89,
+            "snap": 63,
+            "tgtShare": 15,
+            "tpg": 4.3,
+            "touches": null,
+            "rz": 0.7
           }
         }
       ],
       "value": {
-        "give": 2323,
-        "get": 2122,
-        "giveAdj": 2144,
-        "getAdj": 2122,
-        "diffPct": -0.01,
+        "give": 3045,
+        "get": 2718,
+        "giveAdj": 2806,
+        "getAdj": 2607,
+        "diffPct": -0.092,
         "fair": true,
-        "verdict": "Even"
+        "verdict": "You pay a little more"
       },
       "you": {
-        "gainPct": 3.3,
+        "gainPct": 1.5,
         "changes": {
           "in": [
             {
-              "n": "DeVonta Smith",
+              "n": "Kyle Pitts Sr.",
+              "slot": "TE"
+            },
+            {
+              "n": "Rashee Rice",
+              "slot": "FLEX"
+            },
+            {
+              "n": "DK Metcalf",
               "slot": "FLEX"
             }
           ],
           "out": [
+            {
+              "n": "Dalton Schultz",
+              "slot": "TE"
+            },
+            {
+              "n": "Stefon Diggs",
+              "slot": "FLEX"
+            },
             {
               "n": "Josh Downs",
               "slot": "FLEX"
@@ -148,67 +189,76 @@
         "drop": null
       },
       "them": {
-        "gainPct": -0.1
+        "gainPct": 2
       },
-      "headline": "Cash in Josh Downs' trade bump and Kirk Cousins' hot streak for DeVonta Smith's new WR1 role",
-      "summary": "Josh Downs and Kirk Cousins are both priced off recent hype that likely fades; DeVonta Smith just became Philadelphia's top target with A.J. Brown gone.",
+      "headline": "Flip Diggs and Downs' hype for a healthier Rice and a dirt-cheap Pitts",
+      "summary": "Sell two Washington/Kansas City wideouts whose prices have already peaked, buy a returning Rice and a crashed-value Pitts to fix your thin TE spot.",
       "confidence": "high",
       "why": {
         "give": [
-          "Downs' value is up 192% in 30 days purely off his trade from Indianapolis to Kansas City; he's not even guaranteed every-down snaps there yet (69% snap, 19% target share)",
-          "Cousins is a 38-year-old journeyman just plugged in after a Week 10 trade from Las Vegas, with Minnesota having already benched two other QBs (Kyler Murray, Carson Wentz) this season"
+          "Diggs' price is up 21% in 30 days, but that already prices in Terry McLaurin's season-ending patellar tendon tear; his 1.14x-of-projection run at 32 is more TD variance than a repeatable role change.",
+          "Downs' value spiked 91% in 30 days purely off landing with Patrick Mahomes; even with his role now up to a 67% snap share and 18% target share, he's still underperforming his own projection (0.83x) — the price has run ahead of the production."
         ],
         "get": [
-          "Smith has taken over as Philadelphia's top target (36% target share, 85% snaps) since A.J. Brown left; his 30-day value dip (-19%) reflects box-score results, not his role",
-          "He's outproducing his projection on a per-target basis (1.09 perf) even while the 30-day trend lags the role change"
+          "Rice is only about 5 games into his return from a hamstring injury that cost him time; his 59% snap share and 17% target share are still ramping, not his ceiling.",
+          "Pitts carries a 63% snap share and 15% target share, but his price has fallen 32% in a month — a gap between his role and his price that analysts call undeniable target volume."
         ],
         "you": [
-          "Smith slots straight into your FLEX in place of Downs with a clearly bigger role",
-          "Clears a crowded bench QB spot (Cousins) you can't start behind Jayden Daniels"
+          "Pitts takes over at TE for Dalton Schultz, and Rice slots into a FLEX spot alongside Metcalf — directly fixes your thin TE roster hole.",
+          "Projected roster value rises about 1.5% even after paying a bit more in FantasyCalc terms."
         ],
         "them": [
-          "Mad Cows are 7-4 and pushing for a playoff spot; Cousins gives them immediate QB depth or a bridge option, and Downs is a buy-low flier on a Chiefs offense trending up",
-          "They're already deep at WR and RB, so moving one WR piece (Smith) for immediate QB/WR depth costs them little"
+          "Ben Hur Returns is 2-10 and thin at QB/TE but deep at WR/RB — two established wideouts help them more than a TE buried behind their WR depth or an injury-recovering Rice.",
+          "Getting proven, startable volume (Diggs, Downs) beats speculative upside this late in a lost season."
         ],
         "experts": [
-          "FantasyPros' 2026 outlook notes Smith has moved into Philadelphia's top receiver role since Brown's departure, roughly a third of the team's targets (fantasypros.com)",
-          "Analysts see Downs' trade to Kansas City as an upgrade in QB play, but caution patience is needed as his role with the Chiefs settles (clutchpoints.com, fantasylife.com)",
-          "Cousins was a surprise Week 10 trade acquisition and was only named Minnesota's starter after Carson Wentz struggled; the Vikings have already cycled through three different QB plans this season (mprnews.org, tsn.ca)"
+          "The Commanders confirmed McLaurin is done for the year with a torn patellar tendon, which is why Diggs' target share and price both jumped before this week (wjla.com, Oct 2026).",
+          "ClutchPoints graded the Downs trade as adding a piece the Chiefs needed, and PFF gave him a 92.7 receiving grade on just 10 snaps in his Week 10 Kansas City debut — a small-sample efficiency spike, not an established role.",
+          "Footballguys' 2026 player spotlight on Pitts argues his target volume is undeniable and he should still be rostered as a top-five TE."
         ]
       },
       "risks": [
-        "If Smith's early-down role doesn't hold once Philadelphia's offense gets fully healthy, the target-share gain shrinks",
-        "Cousins could put together a hot stretch before cooling off, making the sell look early"
+        "If Diggs keeps seeing McLaurin's old targets all season, selling now could look early.",
+        "Atlanta's QB situation is still unsettled with Michael Penix Jr. working back from a torn ACL; uncertain red-zone offense could cap Pitts' touchdown upside even if his target share holds.",
+        "This and the other Ben Hur Returns offer (flpo8j) both move Diggs — only one can actually happen; this is the one to lead with since it also moves Downs."
       ],
       "sources": [
         {
-          "title": "DeVonta Smith 2026 Outlook",
-          "url": "https://www.fantasypros.com/nfl/notes/419844/devonta-smith-2026-outlook.php"
+          "title": "Commanders' Terry McLaurin to miss remainder of season after injury, will undergo surgery",
+          "url": "https://wjla.com/sports/sports-newsletter/commanders-terry-mclaurin-to-miss-remainder-of-season-after-injury-will-undergo-surgery"
         },
         {
-          "title": "Josh Downs Trade to Chiefs: Fantasy Football Fallout",
-          "url": "https://www.fantasylife.com/articles/fantasy/josh-downs-traded-to-chiefs-fantasy-football-fallout"
+          "title": "Chiefs trade deadline grade after adding Josh Downs to struggling WR room",
+          "url": "https://clutchpoints.com/nfl/kansas-city-chiefs/chiefs-trade-deadline-grade-after-adding-josh-downs-to-struggling-wr-room"
         },
         {
-          "title": "O'Connell names Cousins the Vikings' starting QB",
-          "url": "https://www.mprnews.org/story/2026/11/13/oconnell-names-cousins-the-vikings-starting-qb-in-sundays-game-at-green-bay"
+          "title": "Josh Downs injects instant life into Kansas City Chiefs' passing game in team debut",
+          "url": "https://www.pff.com/news/josh-downs-injects-instant-life-into-kansas-city-chiefs-passing-game-in-team-debut"
+        },
+        {
+          "title": "Rashee Rice is back — and his return could change everything for the Chiefs' offense and fantasy managers",
+          "url": "https://www.cbssports.com/nfl/news/rashee-rice-return-impact-chiefs-fantasy-betting"
+        },
+        {
+          "title": "Kyle Pitts: The Target Volume is Undeniable",
+          "url": "https://www.footballguys.com/article/2026-player-spotlights-kyle-pitts-target-volume-is-undeniable"
         }
       ]
     },
     {
-      "id": "bx316e",
+      "id": "flpo8j",
       "partner": {
-        "roster_id": 10,
-        "name": "ChampaignTornadoes",
-        "user": "ChampaignTornadoes",
-        "record": "7-4",
+        "roster_id": 9,
+        "name": "Ben Hur Returns",
+        "user": "BenHur",
+        "record": "2-10",
         "thin": [
-          "TE",
-          "QB"
+          "QB",
+          "TE"
         ],
         "deep": [
-          "WR",
-          "RB"
+          "RB",
+          "WR"
         ]
       },
       "give": [
@@ -217,104 +267,129 @@
           "n": "Stefon Diggs",
           "p": "WR",
           "t": "WAS",
-          "v": 1466,
-          "pr": 28,
-          "trend": 178,
-          "trendPct": 0.14,
+          "v": 1848,
+          "pr": 26,
+          "trend": 323,
+          "trendPct": 0.21,
+          "status": null,
+          "sidelined": false,
+          "tag": "sell_high",
+          "tagBy": "numbers",
+          "form": {
+            "g": 10,
+            "ppg": 13.3,
+            "proj": 11.6,
+            "perf": 1.14,
+            "snap": 61,
+            "tgtShare": 23,
+            "tpg": 7.2,
+            "touches": null,
+            "rz": 0.9
+          }
+        },
+        {
+          "id": "12474",
+          "n": "Woody Marks",
+          "p": "RB",
+          "t": "HOU",
+          "v": 703,
+          "pr": 40,
+          "trend": -72,
+          "trendPct": -0.09,
           "status": null,
           "sidelined": false,
           "tag": null,
           "tagBy": null,
           "form": {
-            "g": 9,
-            "ppg": 13.2,
-            "proj": 11.5,
-            "perf": 1.15,
-            "snap": 61,
-            "tgtShare": 22,
-            "tpg": 7.2,
-            "touches": null,
-            "rz": 0.9
+            "g": 10,
+            "ppg": 8.7,
+            "proj": 10.7,
+            "perf": 0.81,
+            "snap": 58,
+            "tgtShare": 8,
+            "tpg": 2.9,
+            "touches": 13.4,
+            "rz": 2.3
           }
         }
       ],
       "get": [
         {
-          "id": "9484",
-          "n": "Tucker Kraft",
-          "p": "TE",
-          "t": "GB",
-          "v": 1205,
-          "pr": 9,
-          "trend": -812,
-          "trendPct": -0.4,
+          "id": "10229",
+          "n": "Rashee Rice",
+          "p": "WR",
+          "t": "KC",
+          "v": 2165,
+          "pr": 25,
+          "trend": -531,
+          "trendPct": -0.2,
           "status": null,
           "sidelined": false,
           "tag": "buy_low",
-          "tagBy": "research",
+          "tagBy": "numbers",
           "form": {
-            "g": 10,
-            "ppg": 9.3,
-            "proj": 11.3,
-            "perf": 0.82,
-            "snap": 83,
-            "tgtShare": 16,
-            "tpg": 5.6,
+            "g": 9,
+            "ppg": 10.5,
+            "proj": 13.8,
+            "perf": 0.76,
+            "snap": 59,
+            "tgtShare": 17,
+            "tpg": 5.4,
             "touches": null,
-            "rz": 1.1
+            "rz": 1
           }
         },
         {
-          "id": "4881",
-          "n": "Lamar Jackson",
-          "p": "QB",
+          "id": "5012",
+          "n": "Mark Andrews",
+          "p": "TE",
           "t": "BAL",
-          "v": 330,
-          "pr": 19,
-          "trend": -2688,
-          "trendPct": -0.89,
-          "status": "IR",
-          "sidelined": true,
-          "tag": null,
-          "tagBy": null,
+          "v": 379,
+          "pr": 18,
+          "trend": 171,
+          "trendPct": 0.82,
+          "status": null,
+          "sidelined": false,
+          "tag": "buy_low",
+          "tagBy": "numbers",
           "form": {
-            "g": 5,
-            "ppg": 19.2,
-            "proj": 24.1,
-            "perf": 0.8,
-            "snap": 73,
-            "tgtShare": null,
-            "tpg": null,
+            "g": 12,
+            "ppg": 7,
+            "proj": 9.2,
+            "perf": 0.76,
+            "snap": 62,
+            "tgtShare": 17,
+            "tpg": 4.8,
             "touches": null,
-            "rz": 1
+            "rz": 0.8
           }
         }
       ],
       "value": {
-        "give": 1466,
-        "get": 1535,
-        "giveAdj": 1466,
-        "getAdj": 1469,
-        "diffPct": 0.002,
+        "give": 2551,
+        "get": 2544,
+        "giveAdj": 2410,
+        "getAdj": 2468,
+        "diffPct": 0.027,
         "fair": true,
         "verdict": "Even"
       },
       "you": {
-        "gainPct": 2.2,
+        "gainPct": 2.9,
         "changes": {
           "in": [
             {
-              "n": "Tucker Kraft",
+              "n": "Mark Andrews",
               "slot": "TE"
             },
             {
-              "n": "DK Metcalf",
+              "n": "Rashee Rice",
               "slot": "FLEX"
             }
           ],
           "out": [
             {
-              "n": "Juwan Johnson",
+              "n": "Dalton Schultz",
               "slot": "TE"
             },
             {
@@ -326,462 +401,98 @@
         "drop": null
       },
       "them": {
-        "gainPct": -0.6
+        "gainPct": 2
       },
-      "headline": "Flip a hot flex receiver for a tight end who's still just getting back up to speed",
-      "summary": "Stefon Diggs is playing above his projection right now; Tucker Kraft is a year removed from a torn ACL and still working back to his snap share without the production to match yet.",
+      "headline": "Sell Diggs again, this time for Rice plus a cheap Mark Andrews flier",
+      "summary": "A second way to cash out Diggs — pair him with a throw-in bench piece for a returning Rice and an undervalued Andrews.",
       "confidence": "medium",
       "why": {
         "give": [
-          "Diggs is beating his projection (1.15 perf, +14% 30-day value) on a lower target share (22%) than his price implies — due for a correction"
+          "Same Diggs sell case: his price is up 21% in 30 days on McLaurin's season-ending injury, and that news is already baked into the number.",
+          "Woody Marks is a low-usage bench piece for you (58% snap, 8% target share) and costs you nothing in your lineup."
         ],
         "get": [
-          "Kraft's snaps are back to normal (83%) after his torn ACL, but his catch rate and scoring haven't caught up yet, which is why his value has dropped 40% in 30 days",
-          "A fantasy outlook published this year says a fully healthy Kraft has a realistic path to a top-three tight end finish"
+          "Rice's 59% snap share and 17% target share still reflect a player easing back from a hamstring injury, not his real role.",
+          "Andrews' price has actually climbed 82% in 30 days on the hope of a bigger role after Isaiah Likely and Charlie Kolar left Baltimore, but his production (0.76x projection) hasn't caught up yet — you're buying before the results confirm the move."
         ],
         "you": [
-          "Kraft replaces Juwan Johnson as your starting tight end, a clear upgrade at a thin position",
-          "DK Metcalf moves into the FLEX spot Diggs vacates, so you're not actually losing a starter"
+          "Andrews takes the TE spot from Dalton Schultz and Rice fills a FLEX spot; roster value projects up about 2.9%."
         ],
         "them": [
-          "ChampaignTornadoes are 7-4 and deep at WR/RB already; adding a proven, healthy flex receiver now matters more to them than keeping a TE still working back from injury",
-          "Lamar Jackson evens the value and costs them nothing of consequence at a position where they're already set"
+          "Ben Hur Returns is thin at TE already and 2-10; adding a proven veteran wideout over a TE they can't start or a receiver still working back from injury fits their rebuild less than it fits your need."
         ],
         "experts": [
-          "A midseason recap notes Kraft 'flops as Packers WRs exploded,' underscoring that the ball isn't finding him yet even though he's playing nearly every snap (draftsharks.com)",
-          "PFF's 2026 outlook piece frames a healthy Kraft as a potential top-three fantasy tight end once he's fully back (pff.com)"
+          "Footballguys' spotlight concedes Andrews' 2025 \"falloff was undeniable\" but argues new OC Declan Doyle's coaching tree has historically elevated tight ends, with Likely and Kolar both gone.",
+          "Andrews himself said this offseason he expects \"a lot of opportunities\" now that Likely and Kolar are gone."
         ]
       },
       "risks": [
-        "If Green Bay's passing game keeps funneling targets to its receivers instead of Kraft, his price may not recover this season",
-        "Diggs could keep running hot if his big-play role expands further"
+        "Andrews' current price already reflects the Likely/Kolar hype; if the targets don't show up, this is a sell-low trap in reverse.",
+        "Overlaps with the other Ben Hur Returns offer (1o6t815) and the Inverness offer (1v9jgg5) — all three move Diggs, so only one of the three can actually happen."
       ],
       "sources": [
         {
-          "title": "Tucker Kraft flops as Packers WRs exploded",
-          "url": "https://www.draftsharks.com/fantasy-football-news/84072/tucker-kraft-flops-as-packers-wrs-exploded"
+          "title": "Commanders' Terry McLaurin to miss remainder of season after injury, will undergo surgery",
+          "url": "https://wjla.com/sports/sports-newsletter/commanders-terry-mclaurin-to-miss-remainder-of-season-after-injury-will-undergo-surgery"
         },
         {
-          "title": "Tucker Kraft fantasy outlook 2026: off PUP and into fantasy lineups",
-          "url": "https://www.pff.com/news/tucker-kraft-fantasy-outlook-2026-off-pup-and-into-fantasy-lineups"
+          "title": "Rashee Rice is back — and his return could change everything for the Chiefs' offense and fantasy managers",
+          "url": "https://www.cbssports.com/nfl/news/rashee-rice-return-impact-chiefs-fantasy-betting"
+        },
+        {
+          "title": "Mark Andrews NFL Fantasy Outlook 2026",
+          "url": "https://www.fanduel.com/research/mark-andrews-nfl-fantasy-outlook-2026"
+        },
+        {
+          "title": "Don't Forget About Mark Andrews",
+          "url": "https://www.footballguys.com/article/2026-player-spotlights-dont-forget-about-mark-andrews"
+        },
+        {
+          "title": "Mark Andrews primed for larger role in 2026?",
+          "url": "https://www.thefantasyfootballers.com/news/630146/mark-andrews-primed-for-larger-role-in-2026/"
         }
       ]
     },
     {
-      "id": "145o834",
+      "id": "1v9jgg5",
       "partner": {
-        "roster_id": 9,
-        "name": "Ben Hur Returns",
-        "user": "BenHur",
-        "record": "2-9",
-        "thin": [
-          "QB",
-          "WR"
-        ],
-        "deep": [
-          "RB",
-          "TE"
-        ]
-      },
-      "give": [
-        {
-          "id": "12492",
-          "n": "Pat Bryant",
-          "p": "WR",
-          "t": "DEN",
-          "v": 458,
-          "pr": 47,
-          "trend": 458,
-          "trendPct": 0,
-          "status": null,
-          "sidelined": false,
-          "tag": null,
-          "tagBy": null,
-          "form": {
-            "g": 6,
-            "ppg": 9,
-            "proj": 7.6,
-            "perf": 1.18,
-            "snap": 59,
-            "tgtShare": 11,
-            "tpg": 3.5,
-            "touches": null,
-            "rz": 0.3
-          }
-        },
-        {
-          "id": "7002",
-          "n": "Juwan Johnson",
-          "p": "TE",
-          "t": "NO",
-          "v": 198,
-          "pr": 21,
-          "trend": -442,
-          "trendPct": -0.69,
-          "status": "Questionable",
-          "sidelined": false,
-          "tag": null,
-          "tagBy": null,
-          "form": {
-            "g": 10,
-            "ppg": 8.6,
-            "proj": 10.3,
-            "perf": 0.84,
-            "snap": 62,
-            "tgtShare": 12,
-            "tpg": 4.3,
-            "touches": null,
-            "rz": 0.7
-          }
-        }
-      ],
-      "get": [
-        {
-          "id": "7553",
-          "n": "Kyle Pitts Sr.",
-          "p": "TE",
-          "t": "ATL",
-          "v": 528,
-          "pr": 14,
-          "trend": -268,
-          "trendPct": -0.34,
-          "status": null,
-          "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "research",
-          "form": {
-            "g": 10,
-            "ppg": 8,
-            "proj": 8.7,
-            "perf": 0.92,
-            "snap": 61,
-            "tgtShare": 15,
-            "tpg": 4.2,
-            "touches": null,
-            "rz": 0.8
-          }
-        },
-        {
-          "id": "11834",
-          "n": "Devaughn Vele",
-          "p": "WR",
-          "t": "NO",
-          "v": 105,
-          "pr": 62,
-          "trend": -480,
-          "trendPct": -0.82,
-          "status": null,
-          "sidelined": false,
-          "tag": null,
-          "tagBy": null,
-          "form": {
-            "g": 10,
-            "ppg": 10.8,
-            "proj": 9.2,
-            "perf": 1.16,
-            "snap": 91,
-            "tgtShare": 17,
-            "tpg": 6.1,
-            "touches": null,
-            "rz": 0.8
-          }
-        }
-      ],
-      "value": {
-        "give": 656,
-        "get": 633,
-        "giveAdj": 616,
-        "getAdj": 612,
-        "diffPct": -0.008,
-        "fair": true,
-        "verdict": "Even"
-      },
-      "you": {
-        "gainPct": 1.6,
-        "changes": {
-          "in": [
-            {
-              "n": "Kyle Pitts Sr.",
-              "slot": "TE"
-            }
-          ],
-          "out": [
-            {
-              "n": "Juwan Johnson",
-              "slot": "TE"
-            }
-          ]
-        },
-        "drop": null
-      },
-      "them": {
-        "gainPct": -0.4
-      },
-      "headline": "Package bench depth to fix your thin tight end spot with Kyle Pitts",
-      "summary": "Pat Bryant and Juwan Johnson are both fringe roster pieces; Kyle Pitts is a clear starting upgrade at tight end even in a middling Atlanta passing game.",
-      "confidence": "medium",
-      "why": {
-        "give": [
-          "Johnson is your current starting tight end but is averaging under his projection (0.84 perf) with a declining role (30-day value -69%)",
-          "Bryant is a WR4/5 piece buried on your bench with a 59% snap share and modest target volume"
-        ],
-        "get": [
-          "Pitts remains Atlanta's clear complementary pass-catching option behind Drake London even as the offense has scuffled",
-          "His price (528) reflects years of up-and-down target volume more than a change in his week-to-week role"
-        ],
-        "you": [
-          "Pitts becomes your starting tight end in place of Johnson, directly fixing your thin TE spot",
-          "You give up only bench pieces (Bryant, Johnson) that weren't starting for you anyway"
-        ],
-        "them": [
-          "Ben Hur Returns are 2-9 and can afford to let Pitts go for a younger value add (Bryant) while clearing a roster spot",
-          "Devaughn Vele is a depth throw-in for them that costs little"
-        ],
-        "experts": [
-          "CBS Sports' ongoing fantasy news coverage of Atlanta's passing game continues to list Pitts as a week-to-week complementary receiving option behind London, with inconsistent weekly catch totals (cbssports.com)"
-        ]
-      },
-      "risks": [
-        "Pitts has disappointed fantasy managers for multiple seasons running, so there's real downside he stays a low-ceiling TE2",
-        "If Atlanta's offense keeps sputtering, his weekly target count may not grow"
-      ],
-      "sources": [
-        {
-          "title": "Falcons' Kyle Pitts: fantasy news",
-          "url": "https://www.cbssports.com/fantasy/football/news/falcons-kyle-pitts-one-catch-in-week-11-loss/"
-        }
-      ]
-    },
-    {
-      "id": "yfabjh",
-      "partner": {
-        "roster_id": 5,
-        "name": "Urbana Rattlesnakes",
-        "user": "jyouakim",
-        "record": "10-1",
-        "thin": [
-          "QB",
-          "WR"
-        ],
-        "deep": [
-          "RB",
-          "TE"
-        ]
-      },
-      "give": [
-        {
-          "id": "12492",
-          "n": "Pat Bryant",
-          "p": "WR",
-          "t": "DEN",
-          "v": 458,
-          "pr": 47,
-          "trend": 458,
-          "trendPct": 0,
-          "status": null,
-          "sidelined": false,
-          "tag": null,
-          "tagBy": null,
-          "form": {
-            "g": 6,
-            "ppg": 9,
-            "proj": 7.6,
-            "perf": 1.18,
-            "snap": 59,
-            "tgtShare": 11,
-            "tpg": 3.5,
-            "touches": null,
-            "rz": 0.3
-          }
-        },
-        {
-          "id": "13424",
-          "n": "Seth McGowan",
-          "p": "RB",
-          "t": "IND",
-          "v": 262,
-          "pr": 49,
-          "trend": 176,
-          "trendPct": 2.05,
-          "status": "Out",
-          "sidelined": false,
-          "tag": null,
-          "tagBy": null,
-          "form": {
-            "g": 11,
-            "ppg": 4.4,
-            "proj": 4,
-            "perf": 1.09,
-            "snap": 23,
-            "tgtShare": 2,
-            "tpg": 0.6,
-            "touches": 5.8,
-            "rz": 0.8
-          }
-        }
-      ],
-      "get": [
-        {
-          "id": "5022",
-          "n": "Dallas Goedert",
-          "p": "TE",
-          "t": "PHI",
-          "v": 512,
-          "pr": 15,
-          "trend": -256,
-          "trendPct": -0.33,
-          "status": "Questionable",
-          "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "research",
-          "form": {
-            "g": 8,
-            "ppg": 9.9,
-            "proj": 10.2,
-            "perf": 0.96,
-            "snap": 72,
-            "tgtShare": 17,
-            "tpg": 5.4,
-            "touches": null,
-            "rz": 0.5
-          }
-        },
-        {
-          "id": "11565",
-          "n": "J.J. McCarthy",
-          "p": "QB",
-          "t": "NYG",
-          "v": 167,
-          "pr": 22,
-          "trend": -96,
-          "trendPct": -0.37,
-          "status": null,
-          "sidelined": false,
-          "tag": null,
-          "tagBy": null,
-          "form": {
-            "g": 6,
-            "ppg": 13.7,
-            "proj": 12,
-            "perf": 1.14,
-            "snap": 63,
-            "tgtShare": null,
-            "tpg": null,
-            "touches": null,
-            "rz": 0.2
-          }
-        }
-      ],
-      "value": {
-        "give": 720,
-        "get": 679,
-        "giveAdj": 668,
-        "getAdj": 646,
-        "diffPct": -0.043,
-        "fair": true,
-        "verdict": "You pay a little more"
-      },
-      "you": {
-        "gainPct": 1.5,
-        "changes": {
-          "in": [
-            {
-              "n": "Dallas Goedert",
-              "slot": "TE"
-            }
-          ],
-          "out": [
-            {
-              "n": "Juwan Johnson",
-              "slot": "TE"
-            }
-          ]
-        },
-        "drop": null
-      },
-      "them": {
-        "gainPct": 0
-      },
-      "headline": "A second path to the same tight end fix: Dallas Goedert instead of Pitts",
-      "summary": "Goedert is PFF's No. 2 graded tight end this season but still priced like a replacement-level option; a late bench piece and a buried backup QB get it done.",
-      "confidence": "high",
-      "why": {
-        "give": [
-          "Bryant is a bench WR with limited snaps and no clear path to your starting lineup",
-          "McGowan is a deep bench RB (23% snap share) you're not starting"
-        ],
-        "get": [
-          "Goedert carries an 80.0 PFF grade this season, 2nd among all qualified tight ends, yet is valued at only 512 — well under where that level of play usually prices",
-          "He's stayed productive and relevant even through an Eagles QB change this season"
-        ],
-        "you": [
-          "Goedert becomes your clear starting tight end upgrade over Johnson",
-          "You part with only bench players who weren't in your lineup"
-        ],
-        "them": [
-          "Urbana Rattlesnakes are 10-1 and flush at TE/RB; moving a TE they can spare for bench pieces that round out their roster costs them little at the position they need least",
-          "J.J. McCarthy is a buried backup QB for them with no path to playing time behind Minnesota's current starter, so it's a low-cost throw-in"
-        ],
-        "experts": [
-          "PFF grades Goedert 80.0 overall this season, 2nd among 30 qualified tight ends (pff.com)",
-          "A midseason Draftsharks piece is headlined 'Dallas Goedert stays useful amid QB shift,' underscoring his role has held up through quarterback turnover in Philadelphia (draftsharks.com)"
-        ]
-      },
-      "risks": [
-        "Goedert has battled durability issues throughout his career, so there's always an injury risk",
-        "If Philadelphia leans run-heavy down the stretch, his target count could stay capped"
-      ],
-      "sources": [
-        {
-          "title": "Dallas Goedert stays useful amid QB shift",
-          "url": "https://www.draftsharks.com/fantasy-football-news/83527/dallas-goedert-stays-useful-amid-qb-shift"
-        },
-        {
-          "title": "Dallas Goedert PFF player page",
-          "url": "https://www.pff.com/nfl/players/dallas-goedert/47272"
-        }
-      ]
-    },
-    {
-      "id": "12d0fsg",
-      "partner": {
-        "roster_id": 4,
-        "name": "Lightning Struyks Twice",
-        "user": "JohnStruyk",
-        "record": "6-5",
+        "roster_id": 11,
+        "name": "Inverness Hissing Iguanas",
+        "user": "Iguanas",
+        "record": "7-5",
         "thin": [
           "WR",
-          "QB"
+          "RB"
         ],
         "deep": [
-          "TE",
-          "RB"
+          "QB",
+          "TE"
         ]
       },
       "give": [
         {
-          "id": "11632",
-          "n": "Malik Nabers",
+          "id": "2449",
+          "n": "Stefon Diggs",
           "p": "WR",
-          "t": "NYG",
-          "v": 5002,
-          "pr": 9,
-          "trend": -521,
-          "trendPct": -0.09,
+          "t": "WAS",
+          "v": 1848,
+          "pr": 26,
+          "trend": 323,
+          "trendPct": 0.21,
           "status": null,
           "sidelined": false,
-          "tag": null,
-          "tagBy": null,
+          "tag": "sell_high",
+          "tagBy": "numbers",
           "form": {
             "g": 10,
-            "ppg": 15.8,
-            "proj": 14.6,
-            "perf": 1.08,
-            "snap": 77,
-            "tgtShare": 29,
-            "tpg": 9.7,
+            "ppg": 13.3,
+            "proj": 11.6,
+            "perf": 1.14,
+            "snap": 61,
+            "tgtShare": 23,
+            "tpg": 7.2,
             "touches": null,
-            "rz": 1.1
+            "rz": 0.9
           }
         },
         {
@@ -789,98 +500,98 @@
           "n": "Josh Downs",
           "p": "WR",
           "t": "KC",
-          "v": 1427,
-          "pr": 29,
-          "trend": 939,
-          "trendPct": 1.92,
+          "v": 1197,
+          "pr": 30,
+          "trend": 571,
+          "trendPct": 0.91,
           "status": null,
           "sidelined": false,
           "tag": "sell_high",
-          "tagBy": "research",
+          "tagBy": "numbers",
           "form": {
-            "g": 11,
-            "ppg": 9.1,
-            "proj": 10.7,
-            "perf": 0.85,
-            "snap": 69,
-            "tgtShare": 19,
-            "tpg": 6.1,
+            "g": 12,
+            "ppg": 8.5,
+            "proj": 10.3,
+            "perf": 0.83,
+            "snap": 67,
+            "tgtShare": 18,
+            "tpg": 5.9,
             "touches": null,
-            "rz": 0.7
+            "rz": 0.8
           }
         }
       ],
       "get": [
         {
-          "id": "8130",
-          "n": "Trey McBride",
+          "id": "10859",
+          "n": "Sam LaPorta",
           "p": "TE",
-          "t": "ARI",
-          "v": 4942,
-          "pr": 2,
-          "trend": -704,
-          "trendPct": -0.12,
+          "t": "DET",
+          "v": 1696,
+          "pr": 8,
+          "trend": -283,
+          "trendPct": -0.14,
           "status": null,
           "sidelined": false,
           "tag": "buy_low",
-          "tagBy": "research",
+          "tagBy": "numbers",
           "form": {
             "g": 11,
-            "ppg": 16.9,
-            "proj": 15.9,
-            "perf": 1.06,
-            "snap": 90,
-            "tgtShare": 29,
-            "tpg": 10.3,
+            "ppg": 10.8,
+            "proj": 12.5,
+            "perf": 0.87,
+            "snap": 89,
+            "tgtShare": 18,
+            "tpg": 5.8,
             "touches": null,
-            "rz": 2
+            "rz": 1.3
           }
         },
         {
-          "id": "12514",
-          "n": "Emeka Egbuka",
-          "p": "WR",
-          "t": "TB",
-          "v": 1198,
-          "pr": 31,
-          "trend": -736,
-          "trendPct": -0.38,
+          "id": "4199",
+          "n": "Aaron Jones Sr.",
+          "p": "RB",
+          "t": "MIN",
+          "v": 1370,
+          "pr": 32,
+          "trend": 240,
+          "trendPct": 0.21,
           "status": null,
           "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "research",
+          "tag": null,
+          "tagBy": null,
           "form": {
-            "g": 8,
-            "ppg": 10.2,
-            "proj": 10.8,
+            "g": 11,
+            "ppg": 11.2,
+            "proj": 11.7,
             "perf": 0.95,
-            "snap": 83,
-            "tgtShare": 24,
-            "tpg": 7.4,
-            "touches": null,
-            "rz": 0.9
+            "snap": 54,
+            "tgtShare": 9,
+            "tpg": 2.5,
+            "touches": 14.9,
+            "rz": 2.4
           }
         }
       ],
       "value": {
-        "give": 6429,
-        "get": 6140,
-        "giveAdj": 6144,
-        "getAdj": 5900,
-        "diffPct": -0.049,
+        "give": 3045,
+        "get": 3066,
+        "giveAdj": 2806,
+        "getAdj": 2792,
+        "diffPct": -0.008,
         "fair": true,
-        "verdict": "You pay a little more"
+        "verdict": "Even"
       },
       "you": {
-        "gainPct": 2,
+        "gainPct": 3.2,
         "changes": {
           "in": [
             {
-              "n": "Trey McBride",
+              "n": "Sam LaPorta",
               "slot": "TE"
             },
             {
-              "n": "Emeka Egbuka",
+              "n": "Aaron Jones Sr.",
               "slot": "FLEX"
             },
             {
@@ -890,11 +601,353 @@
           ],
           "out": [
             {
-              "n": "Malik Nabers",
-              "slot": "WR"
+              "n": "Dalton Schultz",
+              "slot": "TE"
             },
             {
-              "n": "Juwan Johnson",
+              "n": "Stefon Diggs",
+              "slot": "FLEX"
+            },
+            {
+              "n": "Josh Downs",
+              "slot": "FLEX"
+            }
+          ]
+        },
+        "drop": null
+      },
+      "them": {
+        "gainPct": 0.4
+      },
+      "headline": "Move Diggs and Downs for a TE/RB bundle: LaPorta and Aaron Jones",
+      "summary": "Same sell-high wideouts, routed to a different partner for a 89%-snap TE and a goal-line Vikings back.",
+      "confidence": "medium",
+      "why": {
+        "give": [
+          "Diggs' price (+21% in 30 days) already reflects McLaurin's season-ending injury; selling now captures that bump before TD variance cools it off.",
+          "Downs' 91% price spike is pure trade-destination hype — even with his role now at a 67% snap share and 18% target share, he's still underperforming his own projection."
+        ],
+        "get": [
+          "LaPorta is running an 89% snap share but only an 18% target share and is underperforming (0.87x) — the volume is there even though the box score isn't yet.",
+          "Aaron Jones isn't a discount here — his price is already up 21% in 30 days as his 14.9 touches and 2.4 red-zone looks per game in Minnesota's backfield get recognized. He's the fair-price piece that fills your thin RB spot; LaPorta is where the actual bargain is."
+        ],
+        "you": [
+          "LaPorta takes the TE spot from Dalton Schultz and Jones fills a FLEX next to Metcalf, directly addressing your thin TE and RB spots; projected value rises 3.2%."
+        ],
+        "them": [
+          "Inverness Hissing Iguanas is 7-5 and thin at WR/RB but deep at QB/TE — trading a crowded-position TE for a proven wideout fits a team pushing for the playoffs."
+        ],
+        "experts": [
+          "4for4's preseason piece on LaPorta flagged that Detroit's target ceiling is squeezed by Jameson Williams and Amon-Ra St. Brown. Detroit's new OC, Drew Petzing, spent 2023-25 as Arizona's OC during Trey McBride's breakout into a top-five TE — a track record worth watching for LaPorta, though it's not a guarantee.",
+          "Footballguys notes Minnesota's backfield split between Jones and Jordan Mason remains fluid, but Jones has kept the more valuable role when both are healthy."
+        ]
+      },
+      "risks": [
+        "LaPorta's target share has been genuinely squeezed by Detroit's other weapons all season; the Petzing bump is still speculative, not observed.",
+        "If Jordan Mason takes over the Vikings backfield lead, Jones' touches and red-zone work could dry up fast.",
+        "Moves the same Diggs/Downs pair as the Ben Hur Returns offers (1o6t815, flpo8j) — only one of the three Diggs/Downs trades can actually go through."
+      ],
+      "sources": [
+        {
+          "title": "Commanders' Terry McLaurin to miss remainder of season after injury, will undergo surgery",
+          "url": "https://wjla.com/sports/sports-newsletter/commanders-terry-mclaurin-to-miss-remainder-of-season-after-injury-will-undergo-surgery"
+        },
+        {
+          "title": "Josh Downs injects instant life into Kansas City Chiefs' passing game in team debut",
+          "url": "https://www.pff.com/news/josh-downs-injects-instant-life-into-kansas-city-chiefs-passing-game-in-team-debut"
+        },
+        {
+          "title": "Sam LaPorta's Fantasy Ceiling Has Changed, But He's Still a Strong TE1",
+          "url": "https://www.4for4.com/node/180911"
+        },
+        {
+          "title": "How Will Aaron Jones and Jordan Mason Split Touches?",
+          "url": "https://www.footballguys.com/article/2026-how-will-aaron-jones-jordan-mason-split-touches"
+        }
+      ]
+    },
+    {
+      "id": "sspkh5",
+      "partner": {
+        "roster_id": 10,
+        "name": "ChampaignTornadoes",
+        "user": "ChampaignTornadoes",
+        "record": "8-4",
+        "thin": [
+          "TE",
+          "QB"
+        ],
+        "deep": [
+          "WR",
+          "RB"
+        ]
+      },
+      "give": [
+        {
+          "id": "1166",
+          "n": "Kirk Cousins",
+          "p": "QB",
+          "t": "MIN",
+          "v": 804,
+          "pr": 12,
+          "trend": 230,
+          "trendPct": 0.4,
+          "status": null,
+          "sidelined": false,
+          "tag": null,
+          "tagBy": null,
+          "form": {
+            "g": 12,
+            "ppg": 20.4,
+            "proj": 18.5,
+            "perf": 1.11,
+            "snap": 98,
+            "tgtShare": null,
+            "tpg": null,
+            "touches": null,
+            "rz": 0.3
+          }
+        }
+      ],
+      "get": [
+        {
+          "id": "11576",
+          "n": "Braelon Allen",
+          "p": "RB",
+          "t": "NYJ",
+          "v": 716,
+          "pr": 39,
+          "trend": -486,
+          "trendPct": -0.4,
+          "status": null,
+          "sidelined": false,
+          "tag": "buy_low",
+          "tagBy": "numbers",
+          "form": {
+            "g": 12,
+            "ppg": 10.9,
+            "proj": 10.7,
+            "perf": 1.02,
+            "snap": 61,
+            "tgtShare": 8,
+            "tpg": 2.3,
+            "touches": 14.9,
+            "rz": 2.1
+          }
+        },
+        {
+          "id": "3214",
+          "n": "Hunter Henry",
+          "p": "TE",
+          "t": "NE",
+          "v": 137,
+          "pr": 22,
+          "trend": -551,
+          "trendPct": -0.8,
+          "status": null,
+          "sidelined": false,
+          "tag": null,
+          "tagBy": null,
+          "form": {
+            "g": 11,
+            "ppg": 8.5,
+            "proj": 9.7,
+            "perf": 0.87,
+            "snap": 64,
+            "tgtShare": 15,
+            "tpg": 4.1,
+            "touches": null,
+            "rz": 0.5
+          }
+        }
+      ],
+      "value": {
+        "give": 804,
+        "get": 853,
+        "giveAdj": 804,
+        "getAdj": 826,
+        "diffPct": 0.027,
+        "fair": true,
+        "verdict": "Even"
+      },
+      "you": {
+        "gainPct": 0.4,
+        "changes": {
+          "in": [
+            {
+              "n": "Hunter Henry",
+              "slot": "TE"
+            }
+          ],
+          "out": [
+            {
+              "n": "Dalton Schultz",
+              "slot": "TE"
+            }
+          ]
+        },
+        "drop": null
+      },
+      "them": {
+        "gainPct": 0
+      },
+      "headline": "Spend your backup QB on a real Jets RB2 in Braelon Allen",
+      "summary": "Kirk Cousins is dead weight behind Jayden Daniels; flip him for a productive Jets back plus a recovering Patriots TE.",
+      "confidence": "medium",
+      "why": {
+        "give": [
+          "Cousins is your QB2 behind Jayden Daniels and doesn't play; his 1.11x-of-projection line (fueled by garbage-time volume) means nothing to your lineup."
+        ],
+        "get": [
+          "Braelon Allen is getting 14.9 touches and a 61% snap share behind Breece Hall, right at his projection (1.02x), yet his price has fallen 40% in 30 days.",
+          "Hunter Henry is a secondary piece whose price crashed 80% in a month after a foot injury limited him to 8 snaps; he's since returned to a 64% snap share."
+        ],
+        "you": [
+          "Henry takes the TE spot from Dalton Schultz; Allen adds a legitimate flex-caliber bench back at your thinnest position. Roster value projects up slightly."
+        ],
+        "them": [
+          "ChampaignTornadoes are 8-4 and thin at TE/QB but deep at WR/RB — they can use a real backup QB and have RB/TE depth to spare."
+        ],
+        "experts": [
+          "Footballguys' Nov. 4, 2026 Gut Check column says Allen has \"filled in admirably\" for Breece Hall and asked whether he's earned a real committee role.",
+          "ClutchPoints reported Hunter Henry was still working back from the foot injury that sidelined him around Week 9, which explains the price crash on a player who was a top-four fantasy TE in 2025."
+        ]
+      },
+      "risks": [
+        "If Breece Hall is fully healthy, Allen's touches could shrink again.",
+        "Henry's role after returning from the foot injury is unproven week-to-week; treat him as a bonus piece, not the reason for this deal."
+      ],
+      "sources": [
+        {
+          "title": "Braelon Allen, Committee Earned?: The Gut Check No. 694",
+          "url": "https://www.footballguys.com/article/2026-gut-check-no-694-braelon-allen-committee-earned"
+        },
+        {
+          "title": "Patriots news: Hunter Henry practice absence concerns fans ahead of Packers clash",
+          "url": "https://clutchpoints.com/nfl/new-england-patriots/patriots-news-hunter-henry-practice-absence-concern-fans-ahead-packers-clash"
+        }
+      ]
+    },
+    {
+      "id": "10phq9x",
+      "partner": {
+        "roster_id": 9,
+        "name": "Ben Hur Returns",
+        "user": "BenHur",
+        "record": "2-10",
+        "thin": [
+          "QB",
+          "TE"
+        ],
+        "deep": [
+          "RB",
+          "WR"
+        ]
+      },
+      "give": [
+        {
+          "id": "9500",
+          "n": "Josh Downs",
+          "p": "WR",
+          "t": "KC",
+          "v": 1197,
+          "pr": 30,
+          "trend": 571,
+          "trendPct": 0.91,
+          "status": null,
+          "sidelined": false,
+          "tag": "sell_high",
+          "tagBy": "numbers",
+          "form": {
+            "g": 12,
+            "ppg": 8.5,
+            "proj": 10.3,
+            "perf": 0.83,
+            "snap": 67,
+            "tgtShare": 18,
+            "tpg": 5.9,
+            "touches": null,
+            "rz": 0.8
+          }
+        }
+      ],
+      "get": [
+        {
+          "id": "11646",
+          "n": "Jalen Coker",
+          "p": "WR",
+          "t": "CAR",
+          "v": 715,
+          "pr": 40,
+          "trend": -986,
+          "trendPct": -0.58,
+          "status": null,
+          "sidelined": false,
+          "tag": "buy_low",
+          "tagBy": "numbers",
+          "form": {
+            "g": 10,
+            "ppg": 13.1,
+            "proj": 13.5,
+            "perf": 0.97,
+            "snap": 74,
+            "tgtShare": 20,
+            "tpg": 6.7,
+            "touches": null,
+            "rz": 1.1
+          }
+        },
+        {
+          "id": "7553",
+          "n": "Kyle Pitts Sr.",
+          "p": "TE",
+          "t": "ATL",
+          "v": 553,
+          "pr": 14,
+          "trend": -260,
+          "trendPct": -0.32,
+          "status": null,
+          "sidelined": false,
+          "tag": "buy_low",
+          "tagBy": "numbers",
+          "form": {
+            "g": 11,
+            "ppg": 7.7,
+            "proj": 8.7,
+            "perf": 0.89,
+            "snap": 63,
+            "tgtShare": 15,
+            "tpg": 4.3,
+            "touches": null,
+            "rz": 0.7
+          }
+        }
+      ],
+      "value": {
+        "give": 1197,
+        "get": 1268,
+        "giveAdj": 1197,
+        "getAdj": 1157,
+        "diffPct": -0.033,
+        "fair": true,
+        "verdict": "You pay a little more"
+      },
+      "you": {
+        "gainPct": 0.3,
+        "changes": {
+          "in": [
+            {
+              "n": "Kyle Pitts Sr.",
+              "slot": "TE"
+            },
+            {
+              "n": "DK Metcalf",
+              "slot": "FLEX"
+            }
+          ],
+          "out": [
+            {
+              "n": "Dalton Schultz",
               "slot": "TE"
             },
             {
@@ -906,243 +959,51 @@
         "drop": null
       },
       "them": {
-        "gainPct": -0.6
+        "gainPct": 1.5
       },
-      "headline": "Spend from your deep WR room to land an elite buy-low tight end and another receiver",
-      "summary": "You're overloaded at receiver; Malik Nabers and a sold-high Josh Downs convert into Trey McBride, fantasy's TE1 last year now priced down, plus a rising Tampa Bay receiver.",
+      "headline": "Keep Diggs, just sell Downs' trade bump for Pitts and Coker",
+      "summary": "A smaller, lower-risk version: move only Downs for a cheap Pitts plus the Panthers' extended slot receiver.",
       "confidence": "medium",
       "why": {
         "give": [
-          "Nabers is a true alpha WR but you're deep at the position with Wilson, Diggs, Metcalf and Brown also rostered",
-          "Downs is priced up 192% in 30 days purely from his trade hype (see trade with Mad Cows for detail)"
+          "Downs' value is up 91% in 30 days purely on landing in Kansas City; even now at a 67% snap share and 18% target share, he's still below his own projection (0.83x)."
         ],
         "get": [
-          "McBride still commands a 29% target share and 90% snaps as Arizona's clear top receiving option, and his -12% value dip looks like noise against that role",
-          "Egbuka is stepping into a bigger role in Tampa Bay with Mike Evans gone, and his 24% target share and 83% snaps haven't caught up to his price yet (-38% in 30 days)"
+          "Pitts is running a 63% snap share and 15% target share, but his price has dropped 32% in a month — the role hasn't gone anywhere, the market has.",
+          "Coker just signed a three-year, $35 million extension and is locked in as Carolina's primary slot receiver with a 74% snap share and 20% target share."
         ],
         "you": [
-          "McBride fixes your thin TE spot as an outright starter, and Egbuka also moves into your starting lineup; DK Metcalf slides into your remaining FLEX spot",
-          "You're selling from a position of WR surplus rather than weakening your own lineup"
+          "Pitts takes over at TE for Dalton Schultz, and moving Downs opens the FLEX spot for DK Metcalf; Coker adds bench WR depth. Roster value is roughly flat, so this is a low-cost way to address the TE hole without parting with Diggs."
         ],
         "them": [
-          "Lightning Struyks Twice are 6-5 and thin at WR/QB; adding a true WR1 in Nabers directly fills their biggest hole",
-          "They're deep at TE/RB, so moving McBride for a bigger receiver upgrade is a reasonable value swap for a team chasing a playoff spot"
+          "Ben Hur Returns (2-10, thin QB/TE, deep RB/WR) adds a proven slot option plus a path off the crowded TE room they can't start anyway."
         ],
         "experts": [
-          "FantasyPros' mid-2026 outlook ranks McBride first among 59 qualified tight ends with a 25.4% target share (fantasypros.com)",
-          "Coverage of Tampa Bay's 2026 season says Egbuka is 'primed for an even more significant role' with Mike Evans no longer on the roster (nbcsports.com, upi.com)"
+          "DraftSharks' summer piece has Coker locked in as the No. 2 WR in Carolina, and SI confirmed the Panthers backed that up with a three-year extension.",
+          "Footballguys' Pitts spotlight still argues his target volume is undeniable even as his price has slid."
         ]
       },
       "risks": [
-        "Giving up Nabers means trading a true top-10 WR; this only makes sense if your WR depth truly goes unused in your lineup",
-        "Egbuka missed time with a hamstring injury last season; he carries no current injury designation, but it's worth a fresh check before and after the deal"
+        "Coker's per-game output has been held down by Bryce Young's own struggles, so the role doesn't always show up on the scoreboard.",
+        "This deal mostly addresses TE, not your thin RB spot.",
+        "Also moves Downs to Ben Hur Returns, like the other two Ben Hur/Inverness offers — pick at most one Downs trade and at most one Diggs trade across all five."
       ],
       "sources": [
         {
-          "title": "Trey McBride 2026 outlook",
-          "url": "https://www.fantasypros.com/nfl/notes/420631/trey-mcbride-2026-outlook.php"
+          "title": "Josh Downs injects instant life into Kansas City Chiefs' passing game in team debut",
+          "url": "https://www.pff.com/news/josh-downs-injects-instant-life-into-kansas-city-chiefs-passing-game-in-team-debut"
         },
         {
-          "title": "Depleted Bucs lose WR Emeka Egbuka to hamstring injury",
-          "url": "https://www.espn.com/nfl/story/_/id/46575963/depleted-bucs-lose-wr-emeka-egbuka-hamstring-injury"
-        }
-      ]
-    },
-    {
-      "id": "1momogn",
-      "partner": {
-        "roster_id": 11,
-        "name": "Inverness Hissing Iguanas",
-        "user": "Iguanas",
-        "record": "7-4",
-        "thin": [
-          "WR",
-          "TE"
-        ],
-        "deep": [
-          "QB",
-          "RB"
-        ]
-      },
-      "give": [
-        {
-          "id": "12512",
-          "n": "Quinshon Judkins",
-          "p": "RB",
-          "t": "CLE",
-          "v": 1813,
-          "pr": 27,
-          "trend": -18,
-          "trendPct": -0.01,
-          "status": null,
-          "sidelined": false,
-          "tag": null,
-          "tagBy": null,
-          "form": {
-            "g": 9,
-            "ppg": 12,
-            "proj": 11.4,
-            "perf": 1.05,
-            "snap": 52,
-            "tgtShare": 10,
-            "tpg": 3.2,
-            "touches": 16.8,
-            "rz": 2.9
-          }
+          "title": "Kyle Pitts: The Target Volume is Undeniable",
+          "url": "https://www.footballguys.com/article/2026-player-spotlights-kyle-pitts-target-volume-is-undeniable"
         },
         {
-          "id": "1166",
-          "n": "Kirk Cousins",
-          "p": "QB",
-          "t": "MIN",
-          "v": 896,
-          "pr": 12,
-          "trend": 403,
-          "trendPct": 0.82,
-          "status": null,
-          "sidelined": false,
-          "tag": "sell_high",
-          "tagBy": "research",
-          "form": {
-            "g": 11,
-            "ppg": 21.2,
-            "proj": 18.3,
-            "perf": 1.16,
-            "snap": 98,
-            "tgtShare": null,
-            "tpg": null,
-            "touches": null,
-            "rz": 0.3
-          }
-        }
-      ],
-      "get": [
-        {
-          "id": "10859",
-          "n": "Sam LaPorta",
-          "p": "TE",
-          "t": "DET",
-          "v": 1510,
-          "pr": 8,
-          "trend": -619,
-          "trendPct": -0.29,
-          "status": "Questionable",
-          "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "research",
-          "form": {
-            "g": 10,
-            "ppg": 10.5,
-            "proj": 12.4,
-            "perf": 0.84,
-            "snap": 89,
-            "tgtShare": 18,
-            "tpg": 5.9,
-            "touches": null,
-            "rz": 1.3
-          }
+          "title": "Jalen Coker Locked In As The No. 2 WR",
+          "url": "https://www.draftsharks.com/fantasy-football-news/81611/jalen-coker-locked-in-as-the-no-2-wr"
         },
         {
-          "id": "4199",
-          "n": "Aaron Jones Sr.",
-          "p": "RB",
-          "t": "MIN",
-          "v": 1089,
-          "pr": 35,
-          "trend": -625,
-          "trendPct": -0.36,
-          "status": null,
-          "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "research",
-          "form": {
-            "g": 10,
-            "ppg": 10.9,
-            "proj": 11.7,
-            "perf": 0.93,
-            "snap": 56,
-            "tgtShare": 8,
-            "tpg": 2.4,
-            "touches": 15.2,
-            "rz": 2.2
-          }
-        }
-      ],
-      "value": {
-        "give": 2709,
-        "get": 2599,
-        "giveAdj": 2530,
-        "getAdj": 2381,
-        "diffPct": -0.082,
-        "fair": true,
-        "verdict": "You pay a little more"
-      },
-      "you": {
-        "gainPct": 2.7,
-        "changes": {
-          "in": [
-            {
-              "n": "Aaron Jones Sr.",
-              "slot": "RB"
-            },
-            {
-              "n": "Sam LaPorta",
-              "slot": "TE"
-            }
-          ],
-          "out": [
-            {
-              "n": "Quinshon Judkins",
-              "slot": "RB"
-            },
-            {
-              "n": "Juwan Johnson",
-              "slot": "TE"
-            }
-          ]
-        },
-        "drop": null
-      },
-      "them": {
-        "gainPct": 0.9
-      },
-      "headline": "Swap a timeshare rookie RB and a hot backup QB for a settled TE1 and a featured Vikings back",
-      "summary": "Quinshon Judkins is stuck in an unresolved Cleveland backfield timeshare; Sam LaPorta and Aaron Jones Sr. both keep full-time roles despite their recent dips.",
-      "confidence": "medium",
-      "why": {
-        "give": [
-          "Judkins is splitting carries with Dylan Sampson in what's been described as a developing timeshare, with reports this season of his snap count varying week to week on 'situational' grounds",
-          "Cousins is a short-term Vikings starter just installed after the team benched two other QBs this season (see Mad Cows trade for detail)"
-        ],
-        "get": [
-          "LaPorta remains Detroit's top pass-catching tight end (89% snaps, 18% target share); he's currently listed Questionable, so confirm his status before pulling the trigger",
-          "Jones has played through a knee issue this season and still logs 15.2 touches per game as Minnesota's lead back, even as his price dropped 36% in 30 days"
-        ],
-        "you": [
-          "LaPorta becomes your starting tight end over Johnson, and Jones steps into your lineup at RB",
-          "You're not giving up a settled role at RB — Judkins' snaps have been unpredictable all season"
-        ],
-        "them": [
-          "Inverness Hissing Iguanas are 7-4 and already deep at RB; adding Judkins gives them a younger piece while moving on from a TE spot that's been banged up",
-          "They get a QB-needy sweetener in Cousins at no real cost to their roster"
-        ],
-        "experts": [
-          "A CBS Sports report notes the Browns backfield could be 'drifting toward a timeshare' between Judkins and Sampson as the staff looks for solutions",
-          "Jones suffered a knee injury in Minnesota's Oct. 25 win over the Colts this season, got good news on it days later, and has kept his workload since (thevikingage.com)"
-        ]
-      },
-      "risks": [
-        "If Sampson's role shrinks instead of Judkins', this looks like selling too early on the better back",
-        "LaPorta's current Questionable tag and Jones' knee injury both bear watching before locking in the trade"
-      ],
-      "sources": [
-        {
-          "title": "Browns starting RB role unclear, timeshare forming",
-          "url": "https://www.cbssports.com/nfl/news/browns-starting-rb-role-unclear-but-rookie-quinshon-judkins-wont-have-any-guardrails-in-week-2-debut"
-        },
-        {
-          "title": "New Aaron Jones injury details made 2026 more impressive",
-          "url": "https://thevikingage.com/new-aaron-jones-injury-details-made-2026-more-impressive-minnesota-vikings"
+          "title": "Jalen Coker Signs Three-Year Extension With Panthers",
+          "url": "https://www.si.com/onsi/fantasy/nfl/jalen-coker-signs-three-year-extension-with-panthers-boosting-the-dynasty-fantasy-value-of-bryce-young"
         }
       ]
     }
@@ -1151,14 +1012,13 @@
   "review": {
     "checked": true,
     "notes": [
-      "Confirmed none of the hold players (Taylor, Wilson, Metcalf, Brown, Marks) or Jayden Daniels appear as a give piece in any trade.",
-      "awdacw: reconciled two different DeVonta Smith target-share figures into one consistent claim.",
-      "bx316e: reworded the Tucker Kraft snap-share claim to match that his snaps are already back to normal, just not his production.",
-      "145o834: removed an unverifiable specific-game Kyle Pitts stat/citation that didn't match its source; replaced with a general, supported role claim.",
-      "12d0fsg: unified the Trey McBride target-share figure on the work file's own number, swapped in a current Emeka Egbuka source, and added that Egbuka also starts in your lineup alongside McBride.",
-      "1momogn: disclosed Sam LaPorta's current Questionable tag, replaced a misdated/mismatched Aaron Jones source with a correctly-dated one about his own knee injury, and fixed a rib/knee inconsistency in the risks section."
+      "Reviewer caught stale 'Downs: 10 snaps in his debut' framing reused across three trades weeks after that debut; updated to his current 67% snap / 18% target share, still below projection.",
+      "Reviewer caught a fabricated Rotowire/ProFootballNetwork quote attribution on the Andrews trade; replaced with the actual Footballguys framing and a sourced Andrews quote.",
+      "Reviewer caught an uncited FantasyPros attribution on the Petzing/LaPorta point; rewritten as a verified, directly-sourced fact (Petzing was Arizona's OC during McBride's breakout) without the fabricated citation.",
+      "Reviewer flagged the Aaron Jones bullet overstating a 'buy-low' when his price is actually rising; reframed him as the fair-price piece with LaPorta carrying the deal's edge.",
+      "Reviewer flagged that the Pitts-trade-speculation risk was stale (NFL trade deadline already passed); replaced with Atlanta's actual QB uncertainty (Penix recovering from ACL tear).",
+      "Reviewer flagged that four of the five trades draw on the same two sell assets (Diggs, Downs); added explicit mutual-exclusivity notes to each trade's risks so only one Diggs route and one Downs route gets proposed."
     ]
   },
-  "draft_history": null,
-  "started": "2026-12-01T13:54:48.163Z"
+  "draft_history": null
 }
