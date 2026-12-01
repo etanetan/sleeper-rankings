@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "status": "ready",
+  "status": "running",
   "league_id": "1367869106300133376",
   "league_name": "FCFFL",
   "season": "2026",
@@ -1159,5 +1159,6 @@
       "1momogn: disclosed Sam LaPorta's current Questionable tag, replaced a misdated/mismatched Aaron Jones source with a correctly-dated one about his own knee injury, and fixed a rib/knee inconsistency in the risks section."
     ]
   },
-  "draft_history": null
+  "draft_history": null,
+  "started": "2026-12-01T13:54:48.163Z"
 }
