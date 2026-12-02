@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "status": "running",
+  "status": "ready",
   "league_id": "1312115063020081152",
   "league_name": "UMN Dynasty League 🧨",
   "season": "2026",
-  "week": 12,
-  "generated": "2026-11-25T00:12:19.477Z",
+  "week": 13,
+  "generated": "2026-12-02T00:08:07.254Z",
   "values_source": {
     "name": "FantasyCalc",
     "url": "https://fantasycalc.com",
     "api": "https://api.fantasycalc.com/values/current?isDynasty=false&numQbs=2&numTeams=10&ppr=0.5",
-    "fetched": "2026-11-25T00:00:22.300Z"
+    "fetched": "2026-12-01T23:59:12.482Z"
   },
   "me": {
     "name": "UnWorthy Opponent",
-    "record": "5-6",
+    "record": "5-7",
     "thin": [
       "WR",
       "QB"
@@ -26,787 +26,12 @@
   },
   "trades": [
     {
-      "id": "rmqz7y",
-      "partner": {
-        "roster_id": 10,
-        "name": "Bishop Schlottamore",
-        "user": "coalshalot",
-        "record": "5-6",
-        "thin": [
-          "RB",
-          "QB"
-        ],
-        "deep": [
-          "WR",
-          "TE"
-        ]
-      },
-      "give": [
-        {
-          "id": "11566",
-          "n": "Jayden Daniels",
-          "p": "QB",
-          "t": "WAS",
-          "v": 4633,
-          "pr": 9,
-          "trend": 873,
-          "trendPct": 0.23,
-          "status": null,
-          "sidelined": false,
-          "tag": "sell_high",
-          "tagBy": "research",
-          "form": {
-            "g": 8,
-            "ppg": 20.1,
-            "proj": 20.2,
-            "perf": 0.99,
-            "snap": 94,
-            "tgtShare": null,
-            "tpg": null,
-            "touches": null,
-            "rz": 0.9
-          }
-        }
-      ],
-      "get": [
-        {
-          "id": "6813",
-          "n": "Jonathan Taylor",
-          "p": "RB",
-          "t": "IND",
-          "v": 3090,
-          "pr": 14,
-          "trend": -4062,
-          "trendPct": -0.57,
-          "status": null,
-          "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "research",
-          "form": {
-            "g": 11,
-            "ppg": 14.2,
-            "proj": 17.2,
-            "perf": 0.83,
-            "snap": 75,
-            "tgtShare": 13,
-            "tpg": 4.1,
-            "touches": 20,
-            "rz": 3.1
-          }
-        },
-        {
-          "id": "9228",
-          "n": "Bryce Young",
-          "p": "QB",
-          "t": "CAR",
-          "v": 2347,
-          "pr": 16,
-          "trend": -1153,
-          "trendPct": -0.33,
-          "status": null,
-          "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "research",
-          "form": {
-            "g": 10,
-            "ppg": 18.2,
-            "proj": 19.3,
-            "perf": 0.94,
-            "snap": 97,
-            "tgtShare": null,
-            "tpg": null,
-            "touches": null,
-            "rz": 0.7
-          }
-        }
-      ],
-      "value": {
-        "give": 4633,
-        "get": 5437,
-        "giveAdj": 4633,
-        "getAdj": 4968,
-        "diffPct": 0.072,
-        "fair": true,
-        "verdict": "Slightly in your favor"
-      },
-      "you": {
-        "gainPct": 0.4,
-        "changes": {
-          "in": [
-            {
-              "n": "Jonathan Taylor",
-              "slot": "FLEX"
-            },
-            {
-              "n": "Bryce Young",
-              "slot": "SUPER_FLEX"
-            }
-          ],
-          "out": [
-            {
-              "n": "DK Metcalf",
-              "slot": "FLEX"
-            },
-            {
-              "n": "Jayden Daniels",
-              "slot": "SUPER_FLEX"
-            }
-          ]
-        },
-        "drop": {
-          "id": "6650",
-          "n": "Chase McLaughlin",
-          "p": "K",
-          "v": 0
-        }
-      },
-      "them": {
-        "gainPct": 1.8
-      },
-      "headline": "Sell Jayden Daniels at his peak for Jonathan Taylor's crash and a free Bryce Young",
-      "summary": "Daniels is pricing in a career year that carries real injury risk; Taylor's role hasn't actually shrunk as much as his price has, and Young comes along for nearly nothing.",
-      "confidence": "high",
-      "why": {
-        "give": [
-          "Daniels is up 23% in 30 days on 20.1 ppg at 94% snaps — about as hot as his price will ever get.",
-          "His superflex ceiling is tied to rushing production, the least repeatable part of a QB's line."
-        ],
-        "get": [
-          "Taylor's value is down 57% in 30 days, but Indianapolis says it isn't cutting his workload on purpose.",
-          "He's still at 75% snaps and 20 touches/game with a 3.1 red-zone looks/game average — a committee dip, not a benching.",
-          "Young is a near-free include: full-time Panthers starter signed through 2027 at a replacement-level price."
-        ],
-        "you": [
-          "Taylor starts at FLEX and Young at SUPER_FLEX, replacing DK Metcalf and Daniels in your lineup.",
-          "Fills your thin RB spot and gives you two starters instead of one.",
-          "You'll need to drop Chase McLaughlin to open the roster spot — no lineup cost since he's your kicker."
-        ],
-        "them": [
-          "Schlottamore is thin at RB/QB but deep at WR/TE — they're betting Blake Corum can cover Taylor's touches.",
-          "Daniels gives them the single best player at the league's scarcest, highest-value position outright."
-        ],
-        "experts": [
-          "Colts coach Shane Steichen said before Week 9 that Taylor's workload wasn't being deliberately reduced despite trade rumors.",
-          "Taylor logged under 70% of snaps for three straight weeks through Week 10, the longest such stretch of his career since 2023."
-        ]
-      },
-      "risks": [
-        "If Taylor's lighter role is permanent rather than a committee dip, this looks like a bad buy within a month."
-      ],
-      "sources": [
-        {
-          "title": "Colts not planning to rest, limit Taylor as trade rumors swirl",
-          "url": "https://www.tsn.ca/nfl/article/colts-not-planning-to-rest-or-limit-rb-taylors-workload-as-trade-rumors-swirl/"
-        },
-        {
-          "title": "Colts' Week 10 Snap Counts: Jonathan Taylor Continues Lighter Load",
-          "url": "https://roundtable.io/sports/nfl/colts/news/colts-week-10-snap-counts-jonathan-taylor-continues-lighter-load"
-        }
-      ]
-    },
-    {
-      "id": "1j7wugw",
-      "partner": {
-        "roster_id": 10,
-        "name": "Bishop Schlottamore",
-        "user": "coalshalot",
-        "record": "5-6",
-        "thin": [
-          "RB",
-          "QB"
-        ],
-        "deep": [
-          "WR",
-          "TE"
-        ]
-      },
-      "give": [
-        {
-          "id": "8138",
-          "n": "James Cook III",
-          "p": "RB",
-          "t": "BUF",
-          "v": 6482,
-          "pr": 5,
-          "trend": 95,
-          "trendPct": 0.01,
-          "status": null,
-          "sidelined": false,
-          "tag": null,
-          "tagBy": null,
-          "form": {
-            "g": 10,
-            "ppg": 18,
-            "proj": 16.3,
-            "perf": 1.11,
-            "snap": 63,
-            "tgtShare": 7,
-            "tpg": 2.1,
-            "touches": 22.3,
-            "rz": 4.2
-          }
-        },
-        {
-          "id": "2449",
-          "n": "Stefon Diggs",
-          "p": "WR",
-          "t": "WAS",
-          "v": 1131,
-          "pr": 29,
-          "trend": -21,
-          "trendPct": -0.02,
-          "status": null,
-          "sidelined": false,
-          "tag": null,
-          "tagBy": null,
-          "form": {
-            "g": 9,
-            "ppg": 11,
-            "proj": 9.4,
-            "perf": 1.17,
-            "snap": 62,
-            "tgtShare": 22,
-            "tpg": 7.2,
-            "touches": null,
-            "rz": 0.9
-          }
-        }
-      ],
-      "get": [
-        {
-          "id": "6794",
-          "n": "Justin Jefferson",
-          "p": "WR",
-          "t": "MIN",
-          "v": 5962,
-          "pr": 5,
-          "trend": 262,
-          "trendPct": 0.05,
-          "status": null,
-          "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "research",
-          "form": {
-            "g": 9,
-            "ppg": 11.3,
-            "proj": 14.5,
-            "perf": 0.78,
-            "snap": 83,
-            "tgtShare": 29,
-            "tpg": 8.1,
-            "touches": null,
-            "rz": 1
-          }
-        },
-        {
-          "id": "10229",
-          "n": "Rashee Rice",
-          "p": "WR",
-          "t": "KC",
-          "v": 1930,
-          "pr": 21,
-          "trend": 206,
-          "trendPct": 0.12,
-          "status": null,
-          "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "research",
-          "form": {
-            "g": 8,
-            "ppg": 9.1,
-            "proj": 11.6,
-            "perf": 0.79,
-            "snap": 57,
-            "tgtShare": 17,
-            "tpg": 5.5,
-            "touches": null,
-            "rz": 0.9
-          }
-        }
-      ],
-      "value": {
-        "give": 7613,
-        "get": 7892,
-        "giveAdj": 7387,
-        "getAdj": 7506,
-        "diffPct": 0.018,
-        "fair": true,
-        "verdict": "Even"
-      },
-      "you": {
-        "gainPct": 0.8,
-        "changes": {
-          "in": [
-            {
-              "n": "Justin Jefferson",
-              "slot": "WR"
-            },
-            {
-              "n": "Rashee Rice",
-              "slot": "FLEX"
-            }
-          ],
-          "out": [
-            {
-              "n": "James Cook III",
-              "slot": "RB"
-            },
-            {
-              "n": "Stefon Diggs",
-              "slot": "WR"
-            }
-          ]
-        },
-        "drop": null
-      },
-      "them": {
-        "gainPct": 0.3
-      },
-      "headline": "Flip RB depth and Stefon Diggs for Justin Jefferson's QB-discounted target share",
-      "summary": "Jefferson's role is still elite, just buried under bad quarterback play; Rashee Rice's target share is already trending up. Fills your thin WR spot in one move.",
-      "confidence": "high",
-      "why": {
-        "give": [
-          "Cook is a quality back, but your roster is deep at RB — a fair price to pay for a true WR1.",
-          "Diggs (62% snaps, 22% target share) is a complementary piece, not a difference-maker, at this point."
-        ],
-        "get": [
-          "Jefferson is still running an 83% snap share and a 29% target share — his 0.78 performance-vs-projection ratio is the Vikings' QB play, not him.",
-          "Rice's target share has been trending up as the season goes, and he's already up 12% in value over 30 days."
-        ],
-        "you": [
-          "Jefferson starts at WR and Rice at FLEX, replacing Cook and Diggs — a clean upgrade at your weakest position.",
-          "Keeps your deep RB room intact enough to still roster Bijan Robinson and Quinshon Judkins."
-        ],
-        "them": [
-          "Schlottamore is deep at WR/TE but thin at RB; Cook is a true three-down back to address that directly.",
-          "Blake Corum slides into their flex, so they're not left empty at the position they're selling from."
-        ],
-        "experts": [
-          "CBS Sports' Vikings beat coverage says a win over Buffalo didn't cure Jefferson's cold spell, pinning it on Minnesota's quarterback play under Kyler Murray.",
-          "The Fantasy Footballers flagged Rice's target share as continuing to trend up as Kansas City leans on him more."
-        ]
-      },
-      "risks": [
-        "If Minnesota's QB situation never stabilizes, Jefferson's name value keeps outrunning his weekly points."
-      ],
-      "sources": [
-        {
-          "title": "Vikings' Justin Jefferson: Win doesn't cure cold spell",
-          "url": "https://www.cbssports.com/fantasy/football/news/vikings-justin-jefferson-win-doesnt-cure-cold-spell"
-        },
-        {
-          "title": "Rashee Rice: Target share continues to trend up",
-          "url": "https://www.thefantasyfootballers.com/news/639478/rashee-rice-target-share-continues-to-trend-up/"
-        }
-      ]
-    },
-    {
-      "id": "192isab",
-      "partner": {
-        "roster_id": 1,
-        "name": "2x Champ Killer Corgis 🔥",
-        "user": "carterstromberg",
-        "record": "6-5",
-        "thin": [
-          "TE",
-          "RB"
-        ],
-        "deep": [
-          "QB",
-          "WR"
-        ]
-      },
-      "give": [
-        {
-          "id": "7523",
-          "n": "Trevor Lawrence",
-          "p": "QB",
-          "t": "JAX",
-          "v": 6349,
-          "pr": 4,
-          "trend": 1911,
-          "trendPct": 0.43,
-          "status": null,
-          "sidelined": false,
-          "tag": "sell_high",
-          "tagBy": "research",
-          "form": {
-            "g": 10,
-            "ppg": 19.7,
-            "proj": 21,
-            "perf": 0.94,
-            "snap": 97,
-            "tgtShare": null,
-            "tpg": null,
-            "touches": null,
-            "rz": 0.3
-          }
-        },
-        {
-          "id": "9502",
-          "n": "Tank Dell",
-          "p": "WR",
-          "t": "HOU",
-          "v": 317,
-          "pr": 52,
-          "trend": 81,
-          "trendPct": 0.34,
-          "status": null,
-          "sidelined": false,
-          "tag": "sell_high",
-          "tagBy": "research",
-          "form": {
-            "g": 4,
-            "ppg": 8,
-            "proj": 4.1,
-            "perf": 1.95,
-            "snap": 41,
-            "tgtShare": 14,
-            "tpg": 4.5,
-            "touches": null,
-            "rz": 0.3
-          }
-        }
-      ],
-      "get": [
-        {
-          "id": "8183",
-          "n": "Brock Purdy",
-          "p": "QB",
-          "t": "SF",
-          "v": 6355,
-          "pr": 3,
-          "trend": 237,
-          "trendPct": 0.04,
-          "status": null,
-          "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "research",
-          "form": {
-            "g": 10,
-            "ppg": 23.6,
-            "proj": 22,
-            "perf": 1.07,
-            "snap": 97,
-            "tgtShare": null,
-            "tpg": null,
-            "touches": null,
-            "rz": 0.8
-          }
-        },
-        {
-          "id": "7611",
-          "n": "Rhamondre Stevenson",
-          "p": "RB",
-          "t": "NE",
-          "v": 999,
-          "pr": 30,
-          "trend": -252,
-          "trendPct": -0.2,
-          "status": null,
-          "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "research",
-          "form": {
-            "g": 10,
-            "ppg": 10.2,
-            "proj": 11.9,
-            "perf": 0.86,
-            "snap": 63,
-            "tgtShare": 11,
-            "tpg": 3.2,
-            "touches": 13.5,
-            "rz": 1.2
-          }
-        }
-      ],
-      "value": {
-        "give": 6666,
-        "get": 7354,
-        "giveAdj": 6603,
-        "getAdj": 7154,
-        "diffPct": 0.087,
-        "fair": true,
-        "verdict": "Slightly in your favor"
-      },
-      "you": {
-        "gainPct": 1,
-        "changes": {
-          "in": [
-            {
-              "n": "Brock Purdy",
-              "slot": "QB"
-            },
-            {
-              "n": "Rhamondre Stevenson",
-              "slot": "FLEX"
-            }
-          ],
-          "out": [
-            {
-              "n": "Trevor Lawrence",
-              "slot": "QB"
-            },
-            {
-              "n": "DK Metcalf",
-              "slot": "FLEX"
-            }
-          ]
-        },
-        "drop": null
-      },
-      "them": {
-        "gainPct": -0.2
-      },
-      "headline": "Sell Trevor Lawrence and Tank Dell's hot streaks for a steadier Brock Purdy plus a buy-low Stevenson",
-      "summary": "Lawrence's touchdown rate and Dell's per-target efficiency are both running well above what their roles support; Purdy is a proven starter in his own right, and Stevenson is cheap on a committee scare that hasn't actually cost him much.",
-      "confidence": "medium",
-      "why": {
-        "give": [
-          "Lawrence is up 43% in 30 days at 19.7 ppg on 97% snaps — a stretch analysts call partly a touchdown-rate spike that historically cools.",
-          "Dell, four games into a return from his ACL/MCL injury, is producing 1.95x his projection on just a 41% snap share and 14% target share."
-        ],
-        "get": [
-          "Purdy is himself a top-3 value QB this season at 97% snaps and a 1.07 performance ratio — not a discount play, a real upgrade of your floor.",
-          "Stevenson's value is down 20% in 30 days on a knee scare and a split with TreVeyon Henderson, but he's still logging 13.5 touches/game."
-        ],
-        "you": [
-          "Purdy takes over at QB and Stevenson starts at FLEX, replacing Lawrence and DK Metcalf.",
-          "Locks in value from two hot streaks before either one's efficiency normalizes."
-        ],
-        "them": [
-          "A 6-5 team chasing a playoff spot pays a premium for the league's hottest superflex name and a buzzy post-injury efficiency story.",
-          "Even accounting for roster fit, both pieces carry real near-term fantasy buzz that a seller can cash in on."
-        ],
-        "experts": [
-          "Footballguys' season-long look at Lawrence's breakout flags his touchdown rate as a career high unlikely to repeat at this pace.",
-          "Coverage of Stevenson's knee issue and the Henderson split describes his workload as week-to-week rather than settled."
-        ]
-      },
-      "risks": [
-        "Daniels-style injury risk doesn't apply here, but Lawrence's efficiency could hold up longer than expected, making this an early sell.",
-        "Purdy has an extensive injury history of his own and could miss time."
-      ],
-      "sources": [
-        {
-          "title": "Is Trevor Lawrence Finally Elite?",
-          "url": "https://www.footballguys.com/article/2026-is-trevor-lawrence-finally-elite"
-        },
-        {
-          "title": "Tank Dell injury update",
-          "url": "https://www.draftsharks.com/injury-update/nathaniel-dell/13552"
-        },
-        {
-          "title": "Rhamondre Stevenson: injury, latest rumors, Patriots RB and fantasy outlook",
-          "url": "https://bleacherreport.com/articles/25531418-rhamondre-stevenson-injured-latest-rumors-patriots-rb-and-fantasy-outlook-depth-chart"
-        }
-      ]
-    },
-    {
-      "id": "d00k14",
-      "partner": {
-        "roster_id": 7,
-        "name": "BowerRangers MysticForce",
-        "user": "SammyHillstead",
-        "record": "8-3",
-        "thin": [
-          "WR",
-          "RB"
-        ],
-        "deep": [
-          "TE",
-          "QB"
-        ]
-      },
-      "give": [
-        {
-          "id": "11566",
-          "n": "Jayden Daniels",
-          "p": "QB",
-          "t": "WAS",
-          "v": 4633,
-          "pr": 9,
-          "trend": 873,
-          "trendPct": 0.23,
-          "status": null,
-          "sidelined": false,
-          "tag": "sell_high",
-          "tagBy": "research",
-          "form": {
-            "g": 8,
-            "ppg": 20.1,
-            "proj": 20.2,
-            "perf": 0.99,
-            "snap": 94,
-            "tgtShare": null,
-            "tpg": null,
-            "touches": null,
-            "rz": 0.9
-          }
-        },
-        {
-          "id": "12512",
-          "n": "Quinshon Judkins",
-          "p": "RB",
-          "t": "CLE",
-          "v": 1265,
-          "pr": 26,
-          "trend": -93,
-          "trendPct": -0.07,
-          "status": null,
-          "sidelined": false,
-          "tag": null,
-          "tagBy": null,
-          "form": {
-            "g": 9,
-            "ppg": 10.6,
-            "proj": 10.3,
-            "perf": 1.03,
-            "snap": 52,
-            "tgtShare": 10,
-            "tpg": 3.2,
-            "touches": 16.8,
-            "rz": 2.9
-          }
-        }
-      ],
-      "get": [
-        {
-          "id": "7588",
-          "n": "Javonte Williams",
-          "p": "RB",
-          "t": "DAL",
-          "v": 3947,
-          "pr": 8,
-          "trend": -463,
-          "trendPct": -0.1,
-          "status": null,
-          "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "research",
-          "form": {
-            "g": 11,
-            "ppg": 16.1,
-            "proj": 16.6,
-            "perf": 0.97,
-            "snap": 73,
-            "tgtShare": 8,
-            "tpg": 3,
-            "touches": 19.6,
-            "rz": 4.5
-          }
-        },
-        {
-          "id": "12545",
-          "n": "Tyler Shough",
-          "p": "QB",
-          "t": "NO",
-          "v": 2085,
-          "pr": 17,
-          "trend": -1066,
-          "trendPct": -0.34,
-          "status": null,
-          "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "research",
-          "form": {
-            "g": 10,
-            "ppg": 18.1,
-            "proj": 18.3,
-            "perf": 0.99,
-            "snap": 100,
-            "tgtShare": null,
-            "tpg": null,
-            "touches": null,
-            "rz": 1.1
-          }
-        }
-      ],
-      "value": {
-        "give": 5898,
-        "get": 6032,
-        "giveAdj": 5645,
-        "getAdj": 5615,
-        "diffPct": -0.006,
-        "fair": true,
-        "verdict": "Even"
-      },
-      "you": {
-        "gainPct": 0.4,
-        "changes": {
-          "in": [
-            {
-              "n": "Javonte Williams",
-              "slot": "FLEX"
-            },
-            {
-              "n": "Tyler Shough",
-              "slot": "SUPER_FLEX"
-            }
-          ],
-          "out": [
-            {
-              "n": "Quinshon Judkins",
-              "slot": "FLEX"
-            },
-            {
-              "n": "Jayden Daniels",
-              "slot": "SUPER_FLEX"
-            }
-          ]
-        },
-        "drop": null
-      },
-      "them": {
-        "gainPct": -0.4
-      },
-      "headline": "Move Jayden Daniels and a committee back for Dallas's clear lead back plus a cheap backup QB",
-      "summary": "Javonte Williams is the Cowboys' unquestioned bellcow at a 10% value discount, while Daniels — strong as he's been — still carries real injury risk this partner may be willing to absorb.",
-      "confidence": "medium",
-      "why": {
-        "give": [
-          "Daniels is up 23% in 30 days and performing at 0.99 of projection, about as good a sell window as you'll get.",
-          "Judkins (52% snaps, 10% target share) is clearly your RB3, expendable from a deep room."
-        ],
-        "get": [
-          "Williams is Dallas's only real option at RB, on a three-year extension, at 73% snaps and 19.6 touches/game — down 10% in value with no change in role.",
-          "Shough is a 100%-snap starter in New Orleans, priced as a backup after a rough 30 days (-34%)."
-        ],
-        "you": [
-          "Williams starts at FLEX and Shough at SUPER_FLEX, replacing Judkins and Daniels.",
-          "Trims a QB you can't start two of anyway while adding a true starting back."
-        ],
-        "them": [
-          "BowerRangers, already deep at QB, are selling their lead back for a QB1 ceiling — a value bet given their quarterback depth.",
-          "It leaves Judkins as their top rostered RB, so this only makes sense for a team prioritizing the swing at QB over RB stability."
-        ],
-        "experts": [
-          "RotoWire's 2026 Cowboys coverage lists Williams as the clear lead back after signing a three-year, $24M extension.",
-          "Daniels' left elbow has been dislocated in each of the past two seasons, which is the real cost of selling here, not his form."
-        ]
-      },
-      "risks": [
-        "Daniels re-injuring that elbow would make this look like an easy win for you in hindsight — but that's exactly the risk you're selling off."
-      ],
-      "sources": [
-        {
-          "title": "Javonte Williams",
-          "url": "https://www.rotowire.com/football/player/williams-15306"
-        },
-        {
-          "title": "Jayden Daniels injury: Commanders QB dislocates left elbow again in loss to Cowboys",
-          "url": "https://www.fox5dc.com/sports/jayden-daniels-injury-commanders-qb-dislocates-left-elbow-again-loss-cowboys"
-        }
-      ]
-    },
-    {
       "id": "12e41v7",
       "partner": {
         "roster_id": 5,
         "name": "Charity Case",
         "user": "samt00",
-        "record": "4-7",
+        "record": "5-7",
         "thin": [
           "QB",
           "WR"
@@ -822,24 +47,24 @@
           "n": "James Cook III",
           "p": "RB",
           "t": "BUF",
-          "v": 6482,
+          "v": 7039,
           "pr": 5,
-          "trend": 95,
-          "trendPct": 0.01,
+          "trend": 630,
+          "trendPct": 0.1,
           "status": null,
           "sidelined": false,
-          "tag": null,
-          "tagBy": null,
+          "tag": "sell_high",
+          "tagBy": "research",
           "form": {
-            "g": 10,
-            "ppg": 18,
+            "g": 11,
+            "ppg": 18.1,
             "proj": 16.3,
             "perf": 1.11,
             "snap": 63,
             "tgtShare": 7,
-            "tpg": 2.1,
-            "touches": 22.3,
-            "rz": 4.2
+            "tpg": 2,
+            "touches": 23.3,
+            "rz": 4.5
           }
         }
       ],
@@ -849,24 +74,24 @@
           "n": "Chris Olave",
           "p": "WR",
           "t": "NO",
-          "v": 3910,
-          "pr": 12,
-          "trend": -925,
-          "trendPct": -0.19,
+          "v": 4677,
+          "pr": 9,
+          "trend": 35,
+          "trendPct": 0.01,
           "status": null,
           "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "research",
+          "tag": null,
+          "tagBy": null,
           "form": {
-            "g": 10,
-            "ppg": 13.3,
-            "proj": 13.7,
-            "perf": 0.97,
-            "snap": 82,
+            "g": 11,
+            "ppg": 13.5,
+            "proj": 13.6,
+            "perf": 1,
+            "snap": 83,
             "tgtShare": 28,
-            "tpg": 10.2,
+            "tpg": 10.3,
             "touches": null,
-            "rz": 0.8
+            "rz": 0.7
           }
         },
         {
@@ -874,38 +99,38 @@
           "n": "Zay Flowers",
           "p": "WR",
           "t": "BAL",
-          "v": 3307,
-          "pr": 15,
-          "trend": -1812,
-          "trendPct": -0.35,
+          "v": 3596,
+          "pr": 14,
+          "trend": -2396,
+          "trendPct": -0.4,
           "status": null,
           "sidelined": false,
           "tag": "buy_low",
           "tagBy": "research",
           "form": {
-            "g": 10,
-            "ppg": 12.8,
+            "g": 11,
+            "ppg": 13.4,
             "proj": 13.5,
-            "perf": 0.95,
-            "snap": 71,
+            "perf": 1,
+            "snap": 72,
             "tgtShare": 28,
-            "tpg": 8.2,
+            "tpg": 8.1,
             "touches": null,
-            "rz": 0.9
+            "rz": 1
           }
         }
       ],
       "value": {
-        "give": 6482,
-        "get": 7217,
-        "giveAdj": 6482,
-        "getAdj": 6556,
-        "diffPct": 0.011,
+        "give": 7039,
+        "get": 8273,
+        "giveAdj": 7039,
+        "getAdj": 7554,
+        "diffPct": 0.073,
         "fair": true,
-        "verdict": "Even"
+        "verdict": "Slightly in your favor"
       },
       "you": {
-        "gainPct": 0.3,
+        "gainPct": 1.6,
         "changes": {
           "in": [
             {
@@ -928,156 +153,385 @@
             }
           ]
         },
-        "drop": {
-          "id": "6650",
-          "n": "Chase McLaughlin",
-          "p": "K",
-          "v": 0
-        }
+        "drop": null
       },
       "them": {
-        "gainPct": 2.1
+        "gainPct": 1
       },
-      "headline": "Send RB depth to a seller for two WRs whose QB situations, not their routes, are the problem",
-      "summary": "Olave's target share is untouched, and Flowers is being discounted for a Ravens QB carousel, not a lost role. A 4-7 team should take a sure-thing back over both.",
-      "confidence": "medium",
+      "headline": "Cash in Cook's touchdown binge for two full-time WRs, one about to get Lamar Jackson back",
+      "summary": "James Cook III's red-zone-driven overproduction is as good as it gets; Chris Olave and Zay Flowers both start for you right away, and Flowers is priced like Jacoby Brissett is permanent.",
+      "confidence": "high",
       "why": {
         "give": [
-          "Cook is a fine RB2, but your roster is deep enough at the position to spend him on a thin spot."
+          "Cook: 23.3 touches/g but only a 7% target share and 2 targets/g; his 1.11x overproduction rides 4.5 red-zone touches/g.",
+          "That red-zone rate is the kind of touchdown dependency that regresses once Buffalo's game scripts get tighter down the stretch."
         ],
         "get": [
-          "Olave is running an 82% snap share and 28% target share — his price is only down 19% because New Orleans' offense as a whole has struggled.",
-          "Flowers (71% snaps, 28% target share) is priced down 35% almost entirely because Baltimore has cycled through backup quarterbacks."
+          "Olave: 28% target share, right at his career-long ~27% norm, with no injury flag - a clean, every-down WR2.",
+          "Flowers: on his projection almost exactly (1.0x) with a 28% target share; price is down 40% in 30 days purely on QB downgrade, not his play.",
+          "Lamar Jackson's thumb is a 6-to-10-week recovery from his Week 8 injury, putting a return in play as early as Week 15 - the fantasy playoffs."
         ],
         "you": [
-          "Both start at WR, replacing Cook and DK Metcalf — a full fix of your thin receiver spot in one trade.",
-          "Addresses need directly rather than just banking surplus value.",
-          "You'll need to drop Chase McLaughlin to open the roster spot — no lineup cost since he's your kicker."
+          "Olave and Flowers both start at WR immediately, replacing Cook's RB2 production and the bench-level DK Metcalf flex.",
+          "You add two every-down target earners instead of one back whose ceiling is capped by goal-line luck."
         ],
         "them": [
-          "Charity Case is 4-7 and out of contention; they're likely punting on 2026 and selling veteran WRs for a three-down back to build around next year.",
-          "It leaves them thinner at WR in the near term, but rookie Carnell Tate takes the vacated spot and a lead RB is the safer asset for a rebuild."
+          "Charity Case (5-7) is thin at QB/WR and deep at TE/RB - they'd rather have a workhorse back than two WRs they can spare.",
+          "This is slightly in your favor on FantasyCalc (7%), close enough that a rebuilding-adjacent .500 team still says yes for the need fit."
         ],
         "experts": [
-          "RotoBaller's season outlook had Olave poised for a big target share once Jordyn Tyson opened the year on IR, and that volume has held.",
-          "Coverage of Lamar Jackson's multiple missed starts this year says Flowers has kept earning targets even as the quarterback has changed."
+          "ESPN's Adam Schefter reported Jackson had thumb surgery and the Ravens believe he can return later this season, with Baltimore adding Jacoby Brissett as a bridge.",
+          "Coach Jesse Minter put Jackson's recovery at 6-10 weeks from the Week 8 injury, which lines up with a mid-December return window."
         ]
       },
       "risks": [
-        "If Baltimore's QB situation never settles, Flowers' price may not recover on your timeline."
+        "If Jackson doesn't come back this season, Flowers stays capped by Brissett's lower ceiling.",
+        "Giving up a 23-touch workhorse for two complementary WRs is a real drop in floor if either Olave or Flowers misses time."
       ],
       "sources": [
         {
-          "title": "Chris Olave Has a Clear Path to Massive Early-Season Target Share",
-          "url": "https://www.rotoballer.com/?p=1922735"
+          "title": "Ravens' Jesse Minter gives Lamar Jackson injury return timeline, wide range",
+          "url": "https://clutchpoints.com/nfl/baltimore-ravens/ravens-news-jesse-minter-gives-lamar-jackson-injury-return-timeline-wide-range"
         },
         {
-          "title": "Zay Flowers: Is the Ravens' WR1 About to Take Flight?",
-          "url": "https://www.footballguys.com/article/2026-player-spotlights-zay-flowers-ravens-wr1-about-to-take-flight"
+          "title": "When will Lamar Jackson return? Latest injury update, timeline for Ravens QB",
+          "url": "https://www.aol.com/articles/lamar-jackson-return-latest-injury-191805783.html"
+        },
+        {
+          "title": "Buffalo Bills running back room draws praise despite missing top 5",
+          "url": "https://www.si.com/nfl/bills/onsi/buffalo-bills-running-back-room-draws-praise-despite-missing-top-5"
         }
       ]
     },
     {
-      "id": "6jqdq9",
+      "id": "1gxe8lw",
       "partner": {
-        "roster_id": 5,
-        "name": "Charity Case",
-        "user": "samt00",
-        "record": "4-7",
+        "roster_id": 10,
+        "name": "Bishop Schlottamore",
+        "user": "coalshalot",
+        "record": "6-6",
         "thin": [
-          "QB",
-          "WR"
+          "RB",
+          "QB"
         ],
         "deep": [
           "TE",
-          "RB"
+          "WR"
         ]
       },
       "give": [
         {
-          "id": "12512",
-          "n": "Quinshon Judkins",
+          "id": "8138",
+          "n": "James Cook III",
           "p": "RB",
-          "t": "CLE",
-          "v": 1265,
-          "pr": 26,
-          "trend": -93,
-          "trendPct": -0.07,
+          "t": "BUF",
+          "v": 7039,
+          "pr": 5,
+          "trend": 630,
+          "trendPct": 0.1,
           "status": null,
           "sidelined": false,
-          "tag": null,
-          "tagBy": null,
+          "tag": "sell_high",
+          "tagBy": "research",
           "form": {
-            "g": 9,
-            "ppg": 10.6,
-            "proj": 10.3,
-            "perf": 1.03,
-            "snap": 52,
-            "tgtShare": 10,
-            "tpg": 3.2,
-            "touches": 16.8,
-            "rz": 2.9
+            "g": 11,
+            "ppg": 18.1,
+            "proj": 16.3,
+            "perf": 1.11,
+            "snap": 63,
+            "tgtShare": 7,
+            "tpg": 2,
+            "touches": 23.3,
+            "rz": 4.5
           }
         },
         {
-          "id": "11610",
-          "n": "Malik Washington",
-          "p": "WR",
-          "t": "MIA",
-          "v": 345,
-          "pr": 47,
-          "trend": -56,
-          "trendPct": -0.14,
+          "id": "9482",
+          "n": "Michael Mayer",
+          "p": "TE",
+          "t": "LV",
+          "v": 347,
+          "pr": 17,
+          "trend": 273,
+          "trendPct": 3.69,
           "status": null,
           "sidelined": false,
           "tag": null,
           "tagBy": null,
           "form": {
-            "g": 10,
-            "ppg": 7.7,
-            "proj": 7.7,
-            "perf": 0.99,
-            "snap": 83,
-            "tgtShare": 21,
-            "tpg": 5.7,
+            "g": 12,
+            "ppg": 6.8,
+            "proj": 5.7,
+            "perf": 1.2,
+            "snap": 79,
+            "tgtShare": 15,
+            "tpg": 4.8,
             "touches": null,
-            "rz": 0.7
+            "rz": 0.3
           }
         }
       ],
       "get": [
         {
-          "id": "10859",
-          "n": "Sam LaPorta",
-          "p": "TE",
-          "t": "DET",
-          "v": 1585,
-          "pr": 8,
-          "trend": -552,
-          "trendPct": -0.26,
-          "status": "Questionable",
+          "id": "6794",
+          "n": "Justin Jefferson",
+          "p": "WR",
+          "t": "MIN",
+          "v": 6065,
+          "pr": 5,
+          "trend": 762,
+          "trendPct": 0.14,
+          "status": null,
           "sidelined": false,
-          "tag": "buy_low",
-          "tagBy": "numbers",
+          "tag": null,
+          "tagBy": null,
           "form": {
             "g": 10,
-            "ppg": 8.5,
-            "proj": 10,
-            "perf": 0.85,
-            "snap": 89,
-            "tgtShare": 18,
-            "tpg": 5.9,
+            "ppg": 11.3,
+            "proj": 14.6,
+            "perf": 0.78,
+            "snap": 84,
+            "tgtShare": 31,
+            "tpg": 8.6,
             "touches": null,
+            "rz": 1
+          }
+        },
+        {
+          "id": "8228",
+          "n": "Jaylen Warren",
+          "p": "RB",
+          "t": "PIT",
+          "v": 2425,
+          "pr": 19,
+          "trend": -651,
+          "trendPct": -0.21,
+          "status": null,
+          "sidelined": false,
+          "tag": "buy_low",
+          "tagBy": "research",
+          "form": {
+            "g": 11,
+            "ppg": 13.1,
+            "proj": 14.1,
+            "perf": 0.93,
+            "snap": 69,
+            "tgtShare": 13,
+            "tpg": 4.3,
+            "touches": 17.1,
             "rz": 1.3
           }
         }
       ],
       "value": {
-        "give": 1610,
-        "get": 1585,
-        "giveAdj": 1541,
-        "getAdj": 1585,
-        "diffPct": 0.028,
+        "give": 7386,
+        "get": 8490,
+        "giveAdj": 7317,
+        "getAdj": 8005,
+        "diffPct": 0.098,
+        "fair": true,
+        "verdict": "Slightly in your favor"
+      },
+      "you": {
+        "gainPct": 2.1,
+        "changes": {
+          "in": [
+            {
+              "n": "Jaylen Warren",
+              "slot": "RB"
+            },
+            {
+              "n": "Justin Jefferson",
+              "slot": "WR"
+            }
+          ],
+          "out": [
+            {
+              "n": "James Cook III",
+              "slot": "RB"
+            },
+            {
+              "n": "DK Metcalf",
+              "slot": "FLEX"
+            }
+          ]
+        },
+        "drop": null
+      },
+      "them": {
+        "gainPct": 1.2
+      },
+      "headline": "Move Cook and a throw-in TE for the league's top target earner plus a buy-low Steelers back",
+      "summary": "Justin Jefferson's target share dwarfs anything on your roster and Jaylen Warren has pulled ahead of the Rico Dowdle timeshare that was supposed to cap him.",
+      "confidence": "high",
+      "why": {
+        "give": [
+          "Cook again: 23.3 touches/g on just a 7% target share, with his overproduction (1.11x) built on 4.5 red-zone touches/g.",
+          "Michael Mayer is a 347-value bench TE - this costs you no real depth."
+        ],
+        "get": [
+          "Jefferson: a 31% target share, by far the best in this deal, on 84% of Minnesota's snaps.",
+          "His 0.78x production is low only because an ankle injury cost him games and he's still syncing with new starter Kyler Murray, not because his role shrank.",
+          "Warren: 69% snap share and 17.1 touches/g right now, well above the near-even Dowdle split reported in September - though reporting says that split is still shifting week to week, not settled for good."
+        ],
+        "you": [
+          "Jefferson and Warren both start, in WR and RB, directly replacing Cook and the bench-level DK Metcalf flex.",
+          "This is the best lineup swing of the five trades: a 2.1% team-value gain with an elite target earner plugged straight into your starting WR spot."
+        ],
+        "them": [
+          "Bishop Schlottamore (6-6) is thin at RB/QB and deep at TE/WR, so trading a surplus WR1 for a true workhorse RB (Cook) fills their real hole.",
+          "The deal is slightly in your favor (10%) but still close enough on FantasyCalc that a .500 team chasing a playoff spot takes the bellcow."
+        ],
+        "experts": [
+          "ESPN reported the Vikings named Kyler Murray the starter over J.J. McCarthy, the clearest explanation for Jefferson's rocky connection with a new passer this season.",
+          "Footballguys' backfield outlook on Pittsburgh notes the Warren-Dowdle role is still shifting week to week, so his current lead isn't locked in for the rest of the season."
+        ]
+      },
+      "risks": [
+        "If Murray and Jefferson never click, Minnesota's passing offense - and Jefferson's price - could keep sliding even after you buy in.",
+        "Warren could cede snaps back to Dowdle if Pittsburgh leans the other way in a given week."
+      ],
+      "sources": [
+        {
+          "title": "Vikings name Kyler Murray starting QB over J.J. McCarthy",
+          "url": "https://africa.espn.com/nfl/story/_/id/49583297/vikings-name-kyler-murray-starting-qb-sources-say"
+        },
+        {
+          "title": "Ambiguous Backfields: Continuity Disguised as Change in Pittsburgh and Tennessee",
+          "url": "https://www.footballguys.com/article/2026-ambiguous-backfields-continuity-disguised-as-change-in-pittsburgh-tennessee"
+        },
+        {
+          "title": "Buffalo Bills running back room draws praise despite missing top 5",
+          "url": "https://www.si.com/nfl/bills/onsi/buffalo-bills-running-back-room-draws-praise-despite-missing-top-5"
+        }
+      ]
+    },
+    {
+      "id": "qy3mlm",
+      "partner": {
+        "roster_id": 4,
+        "name": "🏆 Garbage Time Goblins",
+        "user": "PapaGart",
+        "record": "8-4",
+        "thin": [
+          "TE",
+          "QB"
+        ],
+        "deep": [
+          "WR",
+          "RB"
+        ]
+      },
+      "give": [
+        {
+          "id": "7523",
+          "n": "Trevor Lawrence",
+          "p": "QB",
+          "t": "JAX",
+          "v": 6369,
+          "pr": 5,
+          "trend": 563,
+          "trendPct": 0.1,
+          "status": null,
+          "sidelined": false,
+          "tag": "sell_high",
+          "tagBy": "research",
+          "form": {
+            "g": 11,
+            "ppg": 19.5,
+            "proj": 21.1,
+            "perf": 0.92,
+            "snap": 97,
+            "tgtShare": null,
+            "tpg": null,
+            "touches": null,
+            "rz": 0.4
+          }
+        },
+        {
+          "id": "2449",
+          "n": "Stefon Diggs",
+          "p": "WR",
+          "t": "WAS",
+          "v": 1582,
+          "pr": 26,
+          "trend": 291,
+          "trendPct": 0.23,
+          "status": null,
+          "sidelined": false,
+          "tag": "sell_high",
+          "tagBy": "research",
+          "form": {
+            "g": 10,
+            "ppg": 10.9,
+            "proj": 9.5,
+            "perf": 1.14,
+            "snap": 61,
+            "tgtShare": 23,
+            "tpg": 7.2,
+            "touches": null,
+            "rz": 0.9
+          }
+        }
+      ],
+      "get": [
+        {
+          "id": "11560",
+          "n": "Caleb Williams",
+          "p": "QB",
+          "t": "CHI",
+          "v": 5599,
+          "pr": 7,
+          "trend": -783,
+          "trendPct": -0.12,
+          "status": "Questionable",
+          "sidelined": false,
+          "tag": "buy_low",
+          "tagBy": "research",
+          "form": {
+            "g": 8,
+            "ppg": 19.8,
+            "proj": 20.2,
+            "perf": 0.98,
+            "snap": 98,
+            "tgtShare": null,
+            "tpg": null,
+            "touches": null,
+            "rz": 1.1
+          }
+        },
+        {
+          "id": "8150",
+          "n": "Kyren Williams",
+          "p": "RB",
+          "t": "LAR",
+          "v": 2662,
+          "pr": 15,
+          "trend": -2320,
+          "trendPct": -0.47,
+          "status": "Questionable",
+          "sidelined": false,
+          "tag": "buy_low",
+          "tagBy": "research",
+          "form": {
+            "g": 11,
+            "ppg": 14.5,
+            "proj": 15.9,
+            "perf": 0.91,
+            "snap": 64,
+            "tgtShare": 15,
+            "tpg": 5.1,
+            "touches": 17.5,
+            "rz": 3
+          }
+        }
+      ],
+      "value": {
+        "give": 7951,
+        "get": 8261,
+        "giveAdj": 7635,
+        "getAdj": 7729,
+        "diffPct": 0.015,
         "fair": true,
         "verdict": "Even"
       },
@@ -1086,13 +540,401 @@
         "changes": {
           "in": [
             {
-              "n": "Sam LaPorta",
+              "n": "Caleb Williams",
+              "slot": "QB"
+            },
+            {
+              "n": "Kyren Williams",
               "slot": "FLEX"
             }
           ],
           "out": [
             {
-              "n": "Quinshon Judkins",
+              "n": "Trevor Lawrence",
+              "slot": "QB"
+            },
+            {
+              "n": "Stefon Diggs",
+              "slot": "WR"
+            }
+          ]
+        },
+        "drop": null
+      },
+      "them": {
+        "gainPct": -0.8
+      },
+      "headline": "Cash in Lawrence's hot streak and Diggs's part-time outburst for two injury-discounted full-time starters",
+      "summary": "Trevor Lawrence's efficiency is riding a league-leading touchdown rate on below-average volume, and Stefon Diggs is overproducing a part-time role - swap both for a Caleb Williams and Kyren Williams discounted by injury tags, not lost roles.",
+      "confidence": "medium",
+      "why": {
+        "give": [
+          "Lawrence: entering recent weeks he led the league in TD rate (8%+) and was top-2 in EPA/play, but Jacksonville ranks 31st in pace and 27th in pass rate over expected.",
+          "Jacksonville has also pulled starters in blowouts this season, capping his volume even as his per-throw numbers stay elite.",
+          "Diggs: 1.14x overproduction on just a 61% snap share and 23% target share - a part-time role putting up full-time numbers."
+        ],
+        "get": [
+          "Caleb Williams: a 98% snap share and production almost exactly on projection (0.98x), with price down 12% purely on a Questionable injury tag.",
+          "Kyren Williams: still logging 17.5 touches/g and 3.0 red-zone touches/g despite the league's steepest 30-day price drop (-47%); coach Sean McVay has called him the locked-in lead back even as rookie Blake Corum's share grows."
+        ],
+        "you": [
+          "Caleb Williams steps into your starting QB slot and Kyren Williams into FLEX, directly replacing Lawrence and Diggs.",
+          "Both incoming pieces have a clearer shot at sustained volume than the two outgoing pieces, whose current output outpaces their roles."
+        ],
+        "them": [
+          "🏆 Garbage Time Goblins (8-4) are thin at QB and deep at WR/RB, so a true starting QB (Lawrence) plus a FLEX-caliber WR (Diggs) fills their actual need.",
+          "The deal grades even on FantasyCalc (2%), an easy yes for a team in playoff position looking to shore up a thin spot."
+        ],
+        "experts": [
+          "CBS Sports called Lawrence's current stretch the best football of his career, built on elite efficiency rather than high volume, which is exactly the kind of price that's hard to sustain.",
+          "Caleb Williams has carried Questionable hamstring tags before (dated: Oct. 16, Week 6) without losing his starting job - a short-term tag alone isn't evidence his role is at risk."
+        ]
+      },
+      "risks": [
+        "If the Jaguars keep winning and Lawrence's efficiency holds, this looks like selling before the real peak.",
+        "If Blake Corum keeps climbing in LA's rotation, Kyren Williams's touches could keep shrinking even after this trade goes through."
+      ],
+      "sources": [
+        {
+          "title": "Trevor Lawrence playing the best football of his career as Jaguars quietly grow into dark horse contender",
+          "url": "https://www.cbssports.com/nfl/news/trevor-lawrence-playing-great-football-jaguars-dark-horse-contender"
+        },
+        {
+          "title": "Bears list QB Caleb Williams as questionable vs. Falcons, but full week of practice points toward return",
+          "url": "https://chicago.suntimes.com/bears/2026/10/16/bears-list-qb-caleb-williams-as-questionable-vs-falcons-but-full-week-of-practice-points-toward-return"
+        },
+        {
+          "title": "Rams Running Back Usage Could Shift to 50-50 Split With Blake Corum Emerging",
+          "url": "https://www.si.com/nfl/rams/onsi/rams-running-back-split-williams-corum-2026"
+        }
+      ]
+    },
+    {
+      "id": "10d5z94",
+      "partner": {
+        "roster_id": 10,
+        "name": "Bishop Schlottamore",
+        "user": "coalshalot",
+        "record": "6-6",
+        "thin": [
+          "RB",
+          "QB"
+        ],
+        "deep": [
+          "TE",
+          "WR"
+        ]
+      },
+      "give": [
+        {
+          "id": "7523",
+          "n": "Trevor Lawrence",
+          "p": "QB",
+          "t": "JAX",
+          "v": 6369,
+          "pr": 5,
+          "trend": 563,
+          "trendPct": 0.1,
+          "status": null,
+          "sidelined": false,
+          "tag": "sell_high",
+          "tagBy": "research",
+          "form": {
+            "g": 11,
+            "ppg": 19.5,
+            "proj": 21.1,
+            "perf": 0.92,
+            "snap": 97,
+            "tgtShare": null,
+            "tpg": null,
+            "touches": null,
+            "rz": 0.4
+          }
+        },
+        {
+          "id": "2449",
+          "n": "Stefon Diggs",
+          "p": "WR",
+          "t": "WAS",
+          "v": 1582,
+          "pr": 26,
+          "trend": 291,
+          "trendPct": 0.23,
+          "status": null,
+          "sidelined": false,
+          "tag": "sell_high",
+          "tagBy": "research",
+          "form": {
+            "g": 10,
+            "ppg": 10.9,
+            "proj": 9.5,
+            "perf": 1.14,
+            "snap": 61,
+            "tgtShare": 23,
+            "tpg": 7.2,
+            "touches": null,
+            "rz": 0.9
+          }
+        }
+      ],
+      "get": [
+        {
+          "id": "6794",
+          "n": "Justin Jefferson",
+          "p": "WR",
+          "t": "MIN",
+          "v": 6065,
+          "pr": 5,
+          "trend": 762,
+          "trendPct": 0.14,
+          "status": null,
+          "sidelined": false,
+          "tag": null,
+          "tagBy": null,
+          "form": {
+            "g": 10,
+            "ppg": 11.3,
+            "proj": 14.6,
+            "perf": 0.78,
+            "snap": 84,
+            "tgtShare": 31,
+            "tpg": 8.6,
+            "touches": null,
+            "rz": 1
+          }
+        },
+        {
+          "id": "9228",
+          "n": "Bryce Young",
+          "p": "QB",
+          "t": "CAR",
+          "v": 2181,
+          "pr": 18,
+          "trend": -1039,
+          "trendPct": -0.32,
+          "status": null,
+          "sidelined": false,
+          "tag": "buy_low",
+          "tagBy": "research",
+          "form": {
+            "g": 11,
+            "ppg": 18.5,
+            "proj": 19,
+            "perf": 0.97,
+            "snap": 97,
+            "tgtShare": null,
+            "tpg": null,
+            "touches": null,
+            "rz": 0.6
+          }
+        }
+      ],
+      "value": {
+        "give": 7951,
+        "get": 8246,
+        "giveAdj": 7635,
+        "getAdj": 7810,
+        "diffPct": 0.027,
+        "fair": true,
+        "verdict": "Even"
+      },
+      "you": {
+        "gainPct": 0.8,
+        "changes": {
+          "in": [
+            {
+              "n": "Justin Jefferson",
+              "slot": "WR"
+            },
+            {
+              "n": "Bryce Young",
+              "slot": "SUPER_FLEX"
+            }
+          ],
+          "out": [
+            {
+              "n": "Trevor Lawrence",
+              "slot": "QB"
+            },
+            {
+              "n": "Stefon Diggs",
+              "slot": "WR"
+            }
+          ]
+        },
+        "drop": null
+      },
+      "them": {
+        "gainPct": 0.4
+      },
+      "headline": "Flip Lawrence's TD-rate spike and Diggs's week into the league's top target earner plus a QB with a real new offense",
+      "summary": "Justin Jefferson's 31% target share is the best piece in any of these deals, and Bryce Young is finally playing in an offense built to use him - both are cheaper right now than they should be.",
+      "confidence": "medium",
+      "why": {
+        "give": [
+          "Lawrence: a league-leading touchdown rate (8%+) on below-average pace (31st) and pass rate over expected (27th) - elite efficiency papering over thin volume.",
+          "Diggs: 1.14x production on only a 61% snap share, the definition of a part-time role outkicking its coverage."
+        ],
+        "get": [
+          "Jefferson: 31% target share and 84% of Minnesota's snaps, but only 0.78x production while he works back from an ankle injury and syncs with new starter Kyler Murray.",
+          "Bryce Young: Carolina's pass rate jumped from 56.5% to 64.6% this season under new play-calling, with his average depth of target rising from 7.5 to 9.0 yards - and he's still hitting 0.97x his projection even as price fell 32%."
+        ],
+        "you": [
+          "Jefferson starts at WR and Young at Superflex, both clean upgrades over Lawrence and Diggs.",
+          "You're buying the league's best target share and a QB in a suddenly pass-heavy offense, both at a discount."
+        ],
+        "them": [
+          "Bishop Schlottamore (6-6) is thin at RB/QB and deep at TE/WR; moving a surplus WR1 and backup QB for a true starter (Lawrence) plus a bench WR (Diggs) fits their need.",
+          "Grades even on FantasyCalc (3%), reasonable for a .500 team needing a real starting QB more than receiver depth."
+        ],
+        "experts": [
+          "ESPN confirmed the Vikings handed the starting job to Kyler Murray over J.J. McCarthy, the likeliest explanation for Jefferson's below-projection season so far.",
+          "CBS Sports' passing-volume breakdown shows Carolina's scheme change under new play-calling is real and has already lifted Young's production, not just his attempts."
+        ]
+      },
+      "risks": [
+        "If Murray and Jefferson's chemistry never develops, his price could keep falling instead of rebounding.",
+        "Young's expanded role could shrink again if Carolina leans back on the run in games they're trailing late."
+      ],
+      "sources": [
+        {
+          "title": "Vikings name Kyler Murray starting QB over J.J. McCarthy",
+          "url": "https://africa.espn.com/nfl/story/_/id/49583297/vikings-name-kyler-murray-starting-qb-sources-say"
+        },
+        {
+          "title": "Trevor Lawrence playing the best football of his career as Jaguars quietly grow into dark horse contender",
+          "url": "https://www.cbssports.com/nfl/news/trevor-lawrence-playing-great-football-jaguars-dark-horse-contender"
+        },
+        {
+          "title": "What is the key passing number for Carolina Panthers QB Bryce Young?",
+          "url": "https://www.si.com/nfl/panthers/onsi/news/what-is-the-key-passing-number-for-carolina-panthers-qb-bryce-young-01ka2p69gyew"
+        }
+      ]
+    },
+    {
+      "id": "6lz0nh",
+      "partner": {
+        "roster_id": 3,
+        "name": "Beautiful ->",
+        "user": "jpstrom",
+        "record": "3-9",
+        "thin": [
+          "TE",
+          "WR"
+        ],
+        "deep": [
+          "QB",
+          "RB"
+        ]
+      },
+      "give": [
+        {
+          "id": "8138",
+          "n": "James Cook III",
+          "p": "RB",
+          "t": "BUF",
+          "v": 7039,
+          "pr": 5,
+          "trend": 630,
+          "trendPct": 0.1,
+          "status": null,
+          "sidelined": false,
+          "tag": "sell_high",
+          "tagBy": "research",
+          "form": {
+            "g": 11,
+            "ppg": 18.1,
+            "proj": 16.3,
+            "perf": 1.11,
+            "snap": 63,
+            "tgtShare": 7,
+            "tpg": 2,
+            "touches": 23.3,
+            "rz": 4.5
+          }
+        }
+      ],
+      "get": [
+        {
+          "id": "8112",
+          "n": "Drake London",
+          "p": "WR",
+          "t": "ATL",
+          "v": 3954,
+          "pr": 13,
+          "trend": -1134,
+          "trendPct": -0.22,
+          "status": null,
+          "sidelined": false,
+          "tag": "buy_low",
+          "tagBy": "research",
+          "form": {
+            "g": 11,
+            "ppg": 11.6,
+            "proj": 13.2,
+            "perf": 0.88,
+            "snap": 89,
+            "tgtShare": 29,
+            "tpg": 8.2,
+            "touches": null,
+            "rz": 0.5
+          }
+        },
+        {
+          "id": "12527",
+          "n": "Ashton Jeanty",
+          "p": "RB",
+          "t": "LV",
+          "v": 3657,
+          "pr": 12,
+          "trend": -430,
+          "trendPct": -0.11,
+          "status": null,
+          "sidelined": false,
+          "tag": "buy_low",
+          "tagBy": "research",
+          "form": {
+            "g": 12,
+            "ppg": 13.7,
+            "proj": 12.6,
+            "perf": 1.09,
+            "snap": 68,
+            "tgtShare": 18,
+            "tpg": 5.8,
+            "touches": 16.9,
+            "rz": 3.2
+          }
+        }
+      ],
+      "value": {
+        "give": 7039,
+        "get": 7611,
+        "giveAdj": 7039,
+        "getAdj": 6880,
+        "diffPct": -0.023,
+        "fair": true,
+        "verdict": "Even"
+      },
+      "you": {
+        "gainPct": -0.1,
+        "changes": {
+          "in": [
+            {
+              "n": "Ashton Jeanty",
+              "slot": "RB"
+            },
+            {
+              "n": "Drake London",
+              "slot": "WR"
+            }
+          ],
+          "out": [
+            {
+              "n": "James Cook III",
+              "slot": "RB"
+            },
+            {
+              "n": "DK Metcalf",
               "slot": "FLEX"
             }
           ]
@@ -1100,41 +942,49 @@
         "drop": null
       },
       "them": {
-        "gainPct": -0.2
+        "gainPct": -0.5
       },
-      "headline": "Trade a buried committee back and a WR4 for a buy-low Sam LaPorta",
-      "summary": "LaPorta's target share and snap share haven't moved; his price has fallen on an injury tag, not a lost role. He simply outscores what Judkins was giving you at FLEX.",
+      "headline": "Trade Cook's red-zone binge for two younger buy-lows locked into 29% and 18% shares",
+      "summary": "Drake London's target share dwarfs his current price, and Ashton Jeanty's workload keeps growing in Las Vegas - both are priced below what their roles already support.",
       "confidence": "medium",
       "why": {
         "give": [
-          "Judkins (52% snaps, 16.8 touches/game) is your RB3 behind Bijan Robinson, not a lineup piece you need.",
-          "Washington is a limited-role WR4 you aren't starting."
+          "Cook: 23.3 touches/g but just a 7% target share; the 1.11x overproduction is almost entirely 4.5 red-zone touches/g, not receiving work.",
+          "That kind of goal-line-dependent output is the first thing to regress once touchdown luck normalizes."
         ],
         "get": [
-          "LaPorta is down 26% in value over 30 days despite an 89% snap share and 18% target share — the drop tracks his questionable tag, not his role."
+          "London: 29% target share on 89% of Atlanta's snaps, with price down 22% in 30 days despite usage that strong - an alpha role priced like a WR2.",
+          "Jeanty: 18% target share and 16.9 touches/g with 3.2 red-zone touches/g; Las Vegas is still building his workload in both phases."
         ],
         "you": [
-          "LaPorta slots straight into your FLEX in place of Judkins, an immediate points upgrade at a position you're already deep at (McBride).",
-          "Pure value-over-need: it banks a discounted TE1-caliber talent while you still have Judkins' snaps covered elsewhere."
+          "Jeanty starts at RB and London at WR, directly replacing Cook and the bench-level DK Metcalf flex.",
+          "Both incoming pieces already have the target/touch share of starters; you're paying for a price dip, not a role change."
         ],
         "them": [
-          "Charity Case is rebuilding at 4-7 and gets a depth back (Judkins) and a WR (Washington) for a TE they can replace with Carnell Tate."
+          "Beautiful -> (3-9) is thin at TE/WR and deep at QB/RB - a rebuilding team takes the proven workhorse (Cook) over two pieces whose price has been sliding.",
+          "Grades even on FantasyCalc (-2%), close enough that a last-place team prioritizing a known commodity still says yes."
         ],
         "experts": [
-          "LaPorta's hip and back injury history over the past two seasons has kept his price depressed even in weeks where his usage hasn't changed."
+          "Draft Sharks' Week 10 recap had London drawing a team-high 12 targets in a loss to Kansas City, evidence his role hasn't shrunk even as his price has.",
+          "Raiders beat coverage described Jeanty's touches as still week-to-week, with a heavy-involvement game against the Jets followed by a lighter one - volume that should trend up as the rookie's role solidifies."
         ]
       },
       "risks": [
-        "If LaPorta's questionable tag turns into a multi-week absence, this value doesn't show up on your bench for a while."
+        "Jeanty's touches have swung week to week - as few as two carries in one recent game - so his floor isn't fully locked in yet.",
+        "London's price drop partly reflects Atlanta's own passing-game inconsistency, which a change of scenery alone doesn't fix."
       ],
       "sources": [
         {
-          "title": "Sam LaPorta injury update: Latest on Lions TE's status for Week 12 game vs Colts",
-          "url": "https://ca.sports.yahoo.com/news/sam-laporta-injury-latest-lions-143118185.html"
+          "title": "Drake London loads up on targets in lopsided loss",
+          "url": "https://www.draftsharks.com/fantasy-football-news/84265/drake-london-loads-up-on-targets-in-lopsided-loss"
         },
         {
-          "title": "Sam LaPorta dealing with hip injury but should not be sidelined for long",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sam-laporta-dealing-with-hip-injury-but-should-not-be-sidelined-for-long"
+          "title": "Raiders' Ashton Jeanty limited to 2 carries in win vs. Jets",
+          "url": "https://abc7.com/post/raiders-ashton-jeanty-limited-carries-win-jets/20006695/"
+        },
+        {
+          "title": "Raiders' Ashton Jeanty: Heavy involvement in win",
+          "url": "https://www.cbssports.com/fantasy/football/news/raiders-ashton-jeanty-heavy-involvement-in-win"
         }
       ]
     }
@@ -1143,14 +993,11 @@
   "review": {
     "checked": true,
     "notes": [
-      "Confirmed no hold-tagged player (Bijan Robinson, Trey McBride, Garrett Wilson, DK Metcalf) appears on any give side.",
-      "1j7wugw: swapped an unverifiable DraftSharks citation for a confirmed CBS Sports source on Jefferson's QB-driven slump.",
-      "d00k14: rewrote the 'them' bullet — the original wrongly implied Javonte Williams stays on BowerRangers' roster after the trade; he leaves it.",
-      "12e41v7: tightened the Baltimore QB-carousel claim (Huntley wasn't also sidelined) and reframed the partner rationale honestly as a rebuild sell rather than a need fit, since it leaves them thinner at WR.",
-      "rmqz7y and 12e41v7: added the Chase McLaughlin roster-drop requirement to the you bullets.",
-      "6jqdq9: swapped a generic, undated LaPorta citation for a Week 12-specific one."
+      "All stats, snap/target shares, and work-file figures verified as accurate for every trade; no fabricated or mismatched numbers.",
+      "qy3mlm: dropped a Caleb Williams source that was about a different (Week 6) injury scare, not the current tag; reworded to frame it as dated background instead of current news.",
+      "1gxe8lw: softened the Jaylen Warren bullet - he leads the Dowdle timeshare right now but reporting says that split is still shifting week to week, not settled.",
+      "10d5z94, 12e41v7, 6lz0nh confirmed as written; no drops - no trade was judged a bad deal."
     ]
   },
-  "draft_history": null,
-  "started": "2026-12-01T23:55:31.916Z"
+  "draft_history": null
 }
