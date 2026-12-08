@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "status": "ready",
+  "status": "running",
   "league_id": "1312115063020081152",
   "league_name": "UMN Dynasty League 🧨",
   "season": "2026",
@@ -999,5 +999,6 @@
       "10d5z94, 12e41v7, 6lz0nh confirmed as written; no drops - no trade was judged a bad deal."
     ]
   },
-  "draft_history": null
+  "draft_history": null,
+  "started": "2026-12-08T23:54:45.759Z"
 }
