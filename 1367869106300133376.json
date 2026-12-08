@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "status": "ready",
+  "status": "running",
   "league_id": "1367869106300133376",
   "league_name": "FCFFL",
   "season": "2026",
@@ -1020,5 +1020,6 @@
       "Reviewer flagged that four of the five trades draw on the same two sell assets (Diggs, Downs); added explicit mutual-exclusivity notes to each trade's risks so only one Diggs route and one Downs route gets proposed."
     ]
   },
-  "draft_history": null
+  "draft_history": null,
+  "started": "2026-12-08T13:54:41.013Z"
 }
